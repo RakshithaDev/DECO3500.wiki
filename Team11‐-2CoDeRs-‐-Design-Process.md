@@ -1,10 +1,7 @@
 # Project Wiki – Iteration Progress
 
 ## 🔹 Project Overview
-Our project explores how modern art galleries can become more socially engaging for adults. 
-We focus on creating emotional connections through **social and mobile interactions**. 
-The prototype is designed for adult visitors who prefer meaningful, quiet engagement that 
-goes beyond child-oriented interactives.
+Our project explores how augmented reality (AR) can create more meaningful and socially engaging experiences for adult visitors in art galleries. Instead of traditional child-oriented interactives, we focus on designing a quiet, reflective layer of interaction that allows visitors to leave personal impressions and respond to others in subtle, visual ways. By scanning QR codes assigned to artwork, visitors can use their phones to access AR spaces where curator notes and peer reflections coexist, and where they can contribute their own thoughts through text, audio, or emojis. These inputs appear as lightweight AR overlays, forming collective threads of interpretation around the artworks. The aim is to deepen cultural resonance, foster a sense of shared presence, and enhance emotional connection without disrupting the contemplative atmosphere of the gallery.
 
 ---
 
