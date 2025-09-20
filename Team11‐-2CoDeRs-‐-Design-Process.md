@@ -32,15 +32,10 @@ From our qualitative interviews, we can highlight that:
 - Navigation stress (no back/undo) was a major pain point.
 - Need to separate expert vs. visitor comments for credibility.
 - Desire for better visualization (filters, heatmaps, grouping, highlights).
-
 - Immersion breaks from phone use; interactions must stay subtle.
-
 - Users wanted ways to connect/share comments and real-time feedback.
-
 - Confusing features (AI/Siri-like) should be simplified or removed.
-
 - Setup matters: intrusive or dark designs may discourage use.
-
 - We also grouped responses into themes using a simple affinity diagram:  
 
 ![User Analysis](images/user-analysis.png)
