@@ -21,24 +21,27 @@ Mid-Fi Prototype in Figma (Qualitative Testing): We carried out in-depth user wa
 ---
 
 ## 🔹 User Analysis Results
-From our quantitative interviews and observations, several patterns emerged:  
-- Visitors often described the gallery as a *solo* or *passive* experience.  
-- Adults wanted more subtle ways to share thoughts and see what others felt.  
-- Many valued anonymity, while some preferred their name attached to thoughts.  
-- The strongest positive reactions came when users felt “in sync” with others’ reflections.  
+From our **domain interviews** with 10 participants, several patterns emerged:  
+- Many wanted social connection—reading others’ comments, sharing opinions, or sensing a collective response to the artwork.  
+- Some preferred to avoid direct interaction and instead valued the artist’s own perspective or story.  
+- Across both groups there was a strong interest in emotional engagement and opportunities for interactive or co-creation activities.  
 
-From our qualitative interviews, we can highlight that:
-- Users valued seeing others’ reflections and anonymity to reduce judgment.
-- Navigation stress (no back/undo) was a major pain point.
-- Need to separate expert vs. visitor comments for credibility.
-- Desire for better visualization (filters, heatmaps, grouping, highlights).
-- Immersion breaks from phone use; interactions must stay subtle.
-- Users wanted ways to connect/share comments and real-time feedback.
-- Confusing features (AI/Siri-like) should be simplified or removed.
-- Setup matters: intrusive or dark designs may discourage use.
-- We also grouped responses into themes using a simple affinity diagram:  
+These insights shaped two early concept directions:  
+- **Music + AI integration** to create a collaborative soundscape.  
+- **AR comments** to surface audience feedback and reactions within the gallery.
 
-![User Analysis](images/user-analysis.png)
+From our **low-fidelity paper prototype testing** (7 participants: 4 for music, 3 for AR), we found that:  
+- The AR concept was easier to follow and felt more valuable for showing others’ thoughts in context.  
+- The music idea was interesting but less immediate and harder to grasp.  
+- Based on this, we chose to move forward with the AR concept.
+
+From our **mid-fidelity prototype testing** with 4 participants, key feedback included:  
+- Need for visualisation to manage large volumes of comments and highlight trends.  
+- Desire to spotlight artist comments or surface the most liked or most relevant feedback.  
+- Interest in features to like a comment, view other artworks the same user has commented on, and connect with like-minded people.  
+
+These rounds of testing confirmed the AR comment-visualisation concept and guided the next phase: richer comment mapping and social connection features.
+
 
 ---
 
