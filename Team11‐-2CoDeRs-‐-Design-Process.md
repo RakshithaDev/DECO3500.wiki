@@ -1,24 +1,48 @@
-# Project Wiki – Iteration Progress
+## Design Overview  
 
-## 🔹 Project Overview
-Our project explores how AR can create more meaningful and socially engaging experiences for adult visitors in art galleries. Instead of traditional child-oriented interactives, we focus on designing a quiet, reflective layer of interaction that allows visitors to leave personal impressions and respond to others in subtle, visual ways. By scanning QR codes assigned to artwork, visitors can use their phones to access AR spaces where curator notes and peer reflections coexist, and where they can contribute their own thoughts through text and audio transcript. These inputs appear as lightweight AR overlays, forming collective threads of interpretation around the artworks. The aim is to deepen cultural resonance, foster a sense of shared presence, and enhance emotional connection without disrupting the contemplative atmosphere of the gallery.
+### Project Overview  
+<p float="left">
+  <img src="https://raw.githubusercontent.com/RakshithaDev/DECO3500/main/Research/overview.png" alt="Research Overview" width="80%"/>
+</p>  
+
+Our project focuses on **social mobile computing in modern art gallery**, aiming to create **on-site moments** that strengthen **social-emotional connection** between visitors, the artwork, and each other.  
+We explore how subtle cues, co-creation, and multisensory interactions (AR/AI/AUDIO) can deepen engagement **without distracting from the art itself**.  
+
+---
+
+### Literature Review & Context Observation  
+<p float="left">
+  <img src="https://raw.githubusercontent.com/RakshithaDev/DECO3500/main/Research/overview3.jpg" alt="Literature & Context Observation" width="400"/>
+</p>  
+
+We began with a **literature review** and **context observation** to understand current gallery practices.  
+- Literature highlighted how **emotional connection and human context** are often missing in digital gallery tools.  
+- Context observation showed that most **interactive exhibits target children**, leaving adults wanting richer cultural and social connections.  
+
+This stage clarified the **gap**: the need for adult-friendly, emotionally engaging, and socially connected gallery experiences.  
 
 ---
 
-## 🔹 Research
-We grounded our design in domain research on gallery interactivity, digital transformation, and visitor engagement. Prior studies and observations confirmed that most interactive installations are designed for children, leaving adult visitors with limited avenues for participation. Interviews and cultural probe activities revealed that many adults feel passive or isolated during gallery visits and expressed a desire for cultural connection that is both quiet and optional.
+### User Research – Interviews  
+To move from insights to design direction, we conducted **10 in-depth interviews**.  
+The questions explored:  
+- Moments of emotional connection in galleries  
+- Best and worst social experiences with art  
+- How people share their opinions and hear others’ perspectives  
+- Imaginative ways visitors would like to connect emotionally with each other in galleries  
 
-Building on this, we reviewed recent work in AR and social computing that demonstrates how subtle digital layers can enhance meaning-making without overshadowing the art. Case studies such as ArtLens Gallery and research on participatory interpretation highlight the value of lightweight social traces and poly vocal contributions. These insights guided our design of an AR prototype where personal reflections accumulate into shared visual threads, helping visitors feel both individually acknowledged and socially connected.
-
-To validate and refine our ideas, we conducted iterative user studies:
-
-Paper Prototype (Quantitative Testing): Early concept screens were tested with a larger pool of participants using structured questionnaires, producing measurable feedback on clarity, usability, and feature priorities.
-
-Mid-Fi Prototype in Figma (Qualitative Testing): We carried out in-depth user walkthroughs and think-aloud sessions, gathering rich insights into how adults perceived AR-based reflection features, the balance between personal and social interaction, and potential points of confusion or overload.
-
-![Research Sketch](images/research-sketch.png)
+Findings confirmed the need for:  
+- A **social layer** during or after the visit  
+- **Human context** that connects visitors to the artist  
+- **Conversation, stories, and music** that build empathy and meaning  
 
 ---
+
+### Towards the Concept  
+Combining the literature, context observation, and user interviews, we defined our **concept direction**:  
+Designing **brief, on-site micro-interactions** using **AR/AI/AUDIO**, to **strengthen emotional connection** between visitors, the artwork, and each other — while keeping the art at the center.  
+
+
 
 ## 🔹 User Analysis Results
 From our **domain interviews** with 10 participants, several patterns emerged:  
@@ -56,28 +80,50 @@ social connection without disturbing the gallery setting.
 ---
 
 ## 🔹 Iteration 1: Low-Fidelity Prototype & Testing
-Our first prototype was built using paper sketches and user flows. We tested this with four 
-participants using quick think-aloud sessions. Users appreciated the idea of seeing others’ 
-reflections but were confused about when and how to share anonymously. The flow from 
-input to submission needed more clarity.
+Our first iteration prototype was built using paper sketches and user flows, based on our two core concepts — AR and AI music.  
+We tested this with four participants through quick think-aloud sessions.  
 
-![Paper Prototype](images/paper-prototype.jpg)
+Participants appreciated the idea of seeing others’ reflections but were sometimes confused about specific interactions.  
+The flow from input to submission also needed more clarity.
 
----
+ **Related Files:**  
+- [Prototype Photos Folder](https://github.com/RakshithaDev/DECO3500/tree/main/Prototypes/Materials/prototype1)  
+- [Testing Notes (1–6 Users)](https://github.com/RakshithaDev/DECO3500/blob/main/Prototypes/data/Lo-Fi%20Prototype%20Testing%201%20-%206%20users.md)
 
-## 🔹 Iteration 2: Digital Prototype & Testing
-We developed a clickable Figma prototype that simulated the mobile experience. Five 
-participants took part in digital walkthrough testing, followed by interviews. The interview 
-questions focused on emotions, usability, social connection, and scenarios of non-use.
+### Prototype Photos
+<p float="left">
+  <img src="https://raw.githubusercontent.com/RakshithaDev/DECO3500/main/Prototypes/Materials/prototype1/IMG_8057.JPG" alt="Prototype 1 - IMG_8057" width="300"/>
+  <img src="https://raw.githubusercontent.com/RakshithaDev/DECO3500/main/Prototypes/Materials/prototype1/IMG_8064.JPG" alt="Prototype 1 - IMG_8064" width="300"/>
+</p>
 
-The results showed strong appreciation for the anonymity option and a stronger sense of 
-connection when reading others’ reflections. Some participants still needed clearer guidance 
-the first time they used the app. The mobile interaction felt natural, though transitions 
-between screens could be smoother.
+### Analysis Results
+<p float="left">
+  <img src="https://raw.githubusercontent.com/RakshithaDev/DECO3500/main/Prototypes/Analysis/AR.jpg" alt="AR Concept Analysis" width="300"/>
+  <img src="https://raw.githubusercontent.com/RakshithaDev/DECO3500/main/Prototypes/Analysis/MUSIC.jpg" alt="Music Concept Analysis" width="300"/>
+</p>
 
-![Digital Prototype](images/digital-prototype.png)
 
----
+## 🔹 Iteration 2: Mid-Fidelity Prototype & Testing
+Our second iteration focused on building a mid-fidelity digital prototype in Figma.  
+We refined the user flow based on feedback from Iteration 1, aiming for clearer interactions and improved usability.  
+Testing was conducted with multiple participants to evaluate navigation, clarity of instructions, and overall user experience.
+
+ **Related Files:**  
+- [Testing Notes](https://github.com/RakshithaDev/DECO3500/blob/main/Prototypes/data/Mid-Fi%20Figma%20Prototype%20Testing%20Notes.md)  
+- [Storyboard (PDF)](https://github.com/RakshithaDev/DECO3500/blob/main/Prototypes/Design%20Files/Storyboard.pdf)  
+- [Workflow (JPG)](https://github.com/RakshithaDev/DECO3500/blob/main/Prototypes/Design%20Files/workflow.JPG)  
+
+
+### Workflow & Storyboard
+<p float="left">
+  <img src="https://raw.githubusercontent.com/RakshithaDev/DECO3500/main/Prototypes/Design%20Files/workflow.JPG" alt="Workflow Diagram" width="60%"/>
+  <!-- PDF storyboard cannot be previewed inline; link provided above -->
+</p>
+
+###  - [Interactive Figma Prototype](https://www.figma.com/proto/Q3GDKbPVb6btDj67H2erFc/So-Mo?node-id=29-843&t=q1XB9jqwsnaxf2b3-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=29%3A843)
+<img src="https://raw.githubusercontent.com/RakshithaDev/DECO3500/main/Prototypes/Materials/Images/figma-prototype2.png" alt="Mid-Fidelity Figma Prototype" width="700"/>
+
+
 
 ## 🔹 Next Steps
 Our next stage will refine onboarding and instructions, strengthen social interaction 
@@ -86,14 +132,10 @@ short video, and other promotional material for the tradeshow exhibit.
 
 ---
 
-## 🔹 Weekly Logs
-We keep track of our team’s progress and planning through weekly logs.  
-Here are direct links to them:  
+## 🔹 Weekly Logs  
 
-- [Week 5 Log](logs/week5.md)  
-- [Week 6 Log](logs/week6.md)  
-- [Week 7 Log](logs/week7.md)  
-- [Week 8 Log](logs/week8.md)  
+We keep track of our team’s progress and planning through weekly logs.  
+You can view them here: [Weekly_Logs.md](https://github.com/RakshithaDev/DECO3500/blob/main/Weekly_Logs.md) 
 
 ---
 
