@@ -36,9 +36,10 @@ From our **low-fidelity paper prototype testing** (7 participants: 4 for music, 
 - Based on this, we chose to move forward with the AR concept.
 
 From our **mid-fidelity prototype testing** with 4 participants, key feedback included:  
-- Need for visualisation to manage large volumes of comments and highlight trends.  
+- The overall concept was clear and easy to understand.  
+- Suggestions focused on adding visualisation to handle large volumes of comments and highlight trends.  
 - Desire to spotlight artist comments or surface the most liked or most relevant feedback.  
-- Interest in features to like a comment, view other artworks the same user has commented on, and connect with like-minded people.  
+- Interest in features to like a comment, view other artworks the same user has commented on, and connect with like-minded people.   
 
 These rounds of testing confirmed the AR comment-visualisation concept and guided the next phase: richer comment mapping and social connection features.
 
