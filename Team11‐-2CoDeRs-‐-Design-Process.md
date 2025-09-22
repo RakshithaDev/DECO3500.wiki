@@ -24,7 +24,9 @@ This stage clarified the **gap**: the need for adult-friendly, emotionally engag
 ---
 
 ### User Research – Interviews  
-To move from insights to design direction, we conducted **10 in-depth interviews**.  
+To move from insights to design direction, we conducted **10 in-depth interviews**
+- Transcripts: [Interview Transcripts](Research/UserResearch/InterviewTranscripts)  
+- Analysis: [Interview Analysis](Research/UserResearch/InterviewAnalysis) 
 The questions explored:  
 - Moments of emotional connection in galleries  
 - Best and worst social experiences with art  
