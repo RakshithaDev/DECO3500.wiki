@@ -22,9 +22,9 @@ Mid-Fi Prototype in Figma (Qualitative Testing): We carried out in-depth user wa
 
 ## 🔹 User Analysis Results
 From our **domain interviews** with 10 participants, several patterns emerged:  
-- Many wanted social connection—reading others’ comments, sharing opinions, or sensing a collective response to the artwork.  
+- Many wanted social connection, reading others' comments, sharing opinions, or sensing a collective response to the artwork.  
 - Some preferred to avoid direct interaction and instead valued the artist’s own perspective or story.  
-- Across both groups there was a strong interest in emotional engagement and opportunities for interactive or co-creation activities.  
+- Across both groups, there was a strong interest in emotional engagement and opportunities for interactive or co-creation activities.  
 
 These insights shaped two early concept directions:  
 - **Music + AI integration** to create a collaborative soundscape.  
