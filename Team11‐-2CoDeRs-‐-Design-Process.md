@@ -134,7 +134,22 @@ Testing was conducted with multiple participants to evaluate navigation, clarity
 ###  - [Interactive Figma Prototype](https://www.figma.com/proto/Q3GDKbPVb6btDj67H2erFc/So-Mo?node-id=29-843&t=q1XB9jqwsnaxf2b3-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=29%3A843)
 <img src="https://raw.githubusercontent.com/RakshithaDev/DECO3500/main/Prototypes/Materials/Images/figma-prototype2.png" alt="Mid-Fidelity Figma Prototype" width="700"/>
 
+## 🔹 Technical implementation-plan
+📌 Overview
 
+This project lets people point their phone at a physical artwork and see a live comments overlay in Augmented Reality (AR).
+Visitors can also add their own comments, which are stored in a shared Google Sheet and appear instantly for others.
+
+
+On the frontend, the system is built with standard web technologies—HTML5, CSS, and JavaScript. These define the AR scene itself, handle the user interface such as the slide-up comment form, and implement the logic for submitting new comments or fetching existing ones. Because the experience runs in the browser, visitors only need to scan a QR code and allow camera access.
+
+The backend is implemented as a lightweight serverless service using Google Apps Script, deployed as a Web App. This exposes a simple REST API that accepts new comments and appends them to a spreadsheet, while also providing an endpoint for fetching recent comments as JSON. This keeps the infrastructure minimal while still enabling dynamic data flow.
+
+For storage, the project uses Google Sheets as the central comment database. Each row in the sheet records a timestamp, the artwork identifier, the visitor’s name, and their comment. This approach makes the data easy to view, share, and moderate in a collaborative environment.
+
+The hosting of the AR experience is handled through free static site services such as GitHub Pages, Netlify, or Vercel. These platforms provide HTTPS links (a requirement for accessing device cameras in the browser) and serve the project’s index.html file alongside the MindAR target file.
+
+Finally, deployment to end users is done through QR codes placed near each artwork. When scanned, the code opens the hosted WebAR page directly in the phone’s browser, enabling a seamless experience where visitors can view comments already attached to the artwork and contribute their own in real time.
 
 ## 🔹 Next Steps
 Our next stage will refine onboarding and instructions, strengthen social interaction 
@@ -157,20 +172,5 @@ Andrew created the graphic design, storyboard, user testing and poster layout.
 Prisha and Rakshitha concentrated on coding and AR technology integration.  
 
 ---
-## 🔹 Technical implementation-plan
-📌 Overview
 
-This project lets people point their phone at a physical artwork and see a live comments overlay in Augmented Reality (AR).
-Visitors can also add their own comments, which are stored in a shared Google Sheet and appear instantly for others.
-
-
-On the frontend, the system is built with standard web technologies—HTML5, CSS, and JavaScript. These define the AR scene itself, handle the user interface such as the slide-up comment form, and implement the logic for submitting new comments or fetching existing ones. Because the experience runs in the browser, visitors only need to scan a QR code and allow camera access.
-
-The backend is implemented as a lightweight serverless service using Google Apps Script, deployed as a Web App. This exposes a simple REST API that accepts new comments and appends them to a spreadsheet, while also providing an endpoint for fetching recent comments as JSON. This keeps the infrastructure minimal while still enabling dynamic data flow.
-
-For storage, the project uses Google Sheets as the central comment database. Each row in the sheet records a timestamp, the artwork identifier, the visitor’s name, and their comment. This approach makes the data easy to view, share, and moderate in a collaborative environment.
-
-The hosting of the AR experience is handled through free static site services such as GitHub Pages, Netlify, or Vercel. These platforms provide HTTPS links (a requirement for accessing device cameras in the browser) and serve the project’s index.html file alongside the MindAR target file.
-
-Finally, deployment to end users is done through QR codes placed near each artwork. When scanned, the code opens the hosted WebAR page directly in the phone’s browser, enabling a seamless experience where visitors can view comments already attached to the artwork and contribute their own in real time.
 
