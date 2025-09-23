@@ -104,7 +104,7 @@ The flow from input to submission also needed more clarity.
   <img src="https://raw.githubusercontent.com/RakshithaDev/DECO3500/main/Prototypes/Analysis/AR.jpg" alt="AR Concept Analysis" width="300"/>
   <img src="https://raw.githubusercontent.com/RakshithaDev/DECO3500/main/Prototypes/Analysis/MUSIC.jpg" alt="Music Concept Analysis" width="300"/>
 </p>
-### Early Technical Research
+#**Early Technical Research**
 
 In the initial stage of the project, the team explored a more traditional approach to building the AR experience by working with Unity. The idea was to create a standalone mobile application that could recognise artworks and display comments directly within the app. During this phase, significant technical research was carried out: testing Unity’s AR Foundation, experimenting with image tracking, and reviewing options for integrating a comment system with a backend.
 
