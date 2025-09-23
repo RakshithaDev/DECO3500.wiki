@@ -153,7 +153,10 @@ Prisha and Rakshitha concentrated on coding and AR technology integration.
 📌 Overview
 
 This project lets people point their phone at a physical artwork and see a live comments overlay in Augmented Reality (AR).
-Visitors can also add their own comments, which are stored in a shared Google Sheet and appear instantly for others.On the frontend, the system is built with standard web technologies—HTML5, CSS, and JavaScript. These define the AR scene itself, handle the user interface such as the slide-up comment form, and implement the logic for submitting new comments or fetching existing ones. Because the experience runs in the browser, visitors only need to scan a QR code and allow camera access.
+Visitors can also add their own comments, which are stored in a shared Google Sheet and appear instantly for others.
+
+
+On the frontend, the system is built with standard web technologies—HTML5, CSS, and JavaScript. These define the AR scene itself, handle the user interface such as the slide-up comment form, and implement the logic for submitting new comments or fetching existing ones. Because the experience runs in the browser, visitors only need to scan a QR code and allow camera access.
 
 The backend is implemented as a lightweight serverless service using Google Apps Script, deployed as a Web App. This exposes a simple REST API that accepts new comments and appends them to a spreadsheet, while also providing an endpoint for fetching recent comments as JSON. This keeps the infrastructure minimal while still enabling dynamic data flow.
 
