@@ -144,8 +144,8 @@ You can view them here: [Weekly_Logs.md](https://github.com/RakshithaDev/DECO350
 
 ## 🔹 Team Contributions
 Zan focused on building the prototype, user testing, and research analysis.  
-Fay worked on design and research synthesis.  
-Andrew created the graphic design, storyboard, and poster layout.  
+Fay worked on design, prototypes, user testing and research synthesis.  
+Andrew created the graphic design, storyboard, user testing and poster layout.  
 Prisha and Rakshitha concentrated on coding and AR technology integration.  
 
 ---
