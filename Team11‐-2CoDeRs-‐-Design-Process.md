@@ -151,6 +151,10 @@ The hosting of the AR experience is handled through free static site services su
 
 Finally, deployment to end users is done through QR codes placed near each artwork. When scanned, the code opens the hosted WebAR page directly in the phone’s browser, enabling a seamless experience where visitors can view comments already attached to the artwork and contribute their own in real time.
 
+<p float="left">
+  <img src="https://raw.githubusercontent.com/RakshithaDev/DECO3500/main/Prototypes/Materials/Images/codersworking.jpg" alt="Coders Overview" width="80%"/>
+</p>  
+
 ## 🔹 Next Steps
 Our next stage will refine onboarding and instructions, strengthen social interaction 
 elements, and test the prototype in a gallery-like setting. We will also prepare the poster, 
