@@ -104,7 +104,15 @@ The flow from input to submission also needed more clarity.
   <img src="https://raw.githubusercontent.com/RakshithaDev/DECO3500/main/Prototypes/Analysis/AR.jpg" alt="AR Concept Analysis" width="300"/>
   <img src="https://raw.githubusercontent.com/RakshithaDev/DECO3500/main/Prototypes/Analysis/MUSIC.jpg" alt="Music Concept Analysis" width="300"/>
 </p>
+##Early Technical Research
 
+In the initial stage of the project, the team explored a more traditional approach to building the AR experience by working with Unity. The idea was to create a standalone mobile application that could recognise artworks and display comments directly within the app. During this phase, significant technical research was carried out: testing Unity’s AR Foundation, experimenting with image tracking, and reviewing options for integrating a comment system with a backend.
+
+However, we quickly realised that this direction was too technical and resource-intensive for the scope and timeframe of the project. Building and maintaining a full application would require specialised development skills, longer build cycles, and handling cross-platform deployment (iOS and Android), all of which risked slowing down progress.
+
+As a result, the team made the decision to pivot away from Unity and look for a solution that was more lightweight, accessible, and web-based. This led us to carry out further research on WebAR technologies, eventually identifying MindAR (open-source image tracking in the browser) as a suitable alternative. The WebAR approach reduced complexity, avoided the need for app installations, and aligned better with the project’s goal of providing a simple, QR-code-based experience for gallery visitors.
+
+This shift was critical: it allowed the project to remain feasible within our timeframe while still delivering the core functionality of artwork recognition and interactive comments.
 
 ## 🔹 Iteration 2: Mid-Fidelity Prototype & Testing
 Our second iteration focused on building a mid-fidelity digital prototype in Figma.  
