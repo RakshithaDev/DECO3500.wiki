@@ -155,23 +155,24 @@ Future iterations could explore personalized AR visuals or adaptive soundscapes 
 
 <table>
   <tr>
-    <td style="padding-right:14px;">
+    <td style="padding-right:16px;">
       <img src="https://raw.githubusercontent.com/RakshithaDev/DECO3500/815a9e5f4990e5bba3e29e3ae81027168aa7087f/Media%20-%20Images/UQ%20museum%20evaluation%201.1%20.jpg?raw=true"
            alt="UQ Museum Evaluation 1.1"
-           width="400"/>
+           width="450"/>
     </td>
-    <td style="padding-right:14px;">
+    <td style="padding-right:16px;">
       <img src="https://raw.githubusercontent.com/RakshithaDev/DECO3500/815a9e5f4990e5bba3e29e3ae81027168aa7087f/Media%20-%20Images/UQ%20museum%20evaluation%201.3.jpg?raw=true"
            alt="UQ Museum Evaluation 1.3"
-           width="400"/>
+           width="450"/>
     </td>
     <td>
       <img src="https://raw.githubusercontent.com/RakshithaDev/DECO3500/815a9e5f4990e5bba3e29e3ae81027168aa7087f/Media%20-%20Images/UQ%20museum%20evaluation%201.2.jpg?raw=true"
            alt="UQ Museum Evaluation 1.2"
-           width="400"/>
+           width="450"/>
     </td>
   </tr>
 </table>
+
 
 
 ### Exhibition Preparation
@@ -203,9 +204,9 @@ In the final weeks, the team prepared exhibition materials including the poster,
 ---
 
 ## References & Links
-- [Add link to interview transcripts folder]
-- [Add link to prototype folder]
-- [Add link to testing photos folder]
+- [Interview Transcripts](https://github.com/RakshithaDev/DECO3500/tree/815a9e5f4990e5bba3e29e3ae81027168aa7087f/Research/UserResearch/InterviewTranscripts)
+- [Prototype Folder](https://github.com/RakshithaDev/DECO3500/tree/815a9e5f4990e5bba3e29e3ae81027168aa7087f/Prototypes)
+- [Promotional Materials](https://github.com/RakshithaDev/DECO3500/tree/815a9e5f4990e5bba3e29e3ae81027168aa7087f/Promotional%20Material)
 - [Add references or citation list]
 
 ---
