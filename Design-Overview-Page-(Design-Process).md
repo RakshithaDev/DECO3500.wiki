@@ -1,13 +1,15 @@
 # **Beyond Art: Feel . Reflect . Connect**
 
 ## Cover Image
-![Cover Image](Media-Images/cover-img.jpg)
+<img src="https://github.com/RakshithaDev/DECO3500/blob/937308554b3c97701b51a8f9a1763cc7fa732da5/Media%20-%20Images/Cover%20img.jpg?raw=true" 
+     alt="Cover Image" width="500"/>
 
 
 ---
 
 ## Conference Poster & Prototype
-- **Poster / Promotional Material:** [Link]
+- **Poster / Promotional Material:** [View Poster Folder](https://github.com/RakshithaDev/DECO3500/tree/33b4a78c0ce885f3011e97770ec5ca6634774264/Poster)
+
 - **Prototype Link:** [Add hosted WebAR link here]
 
 **Instructions:** Scan the QR code near an artwork → allow camera access → view or add comments overlayed in AR.
