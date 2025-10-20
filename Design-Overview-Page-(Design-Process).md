@@ -106,9 +106,9 @@ In the final weeks, the team prepared exhibition materials including the poster,
 | Method | Participants | Focus | Outcome |
 |---------|---------------|--------|----------|
 | Interviews | 10 | Emotional triggers in art engagement | Grounded early problem framing |
-| Paper Prototype | 6 | Concept clarity & flow | Selected AR path |
-| Mid-Fi (Figma) | 8 | Usability & interaction flow | Improved feedback & privacy cues |
-| High-Fi (Gallery) | 10 | Real-world experience | Validated connection & intuitiveness |
+| Paper Prototype | 7 | Concept clarity & flow | Selected AR path |
+| Mid-Fi (Figma) | 5 | Usability & interaction flow | Improved feedback & privacy cues |
+| High-Fi (Gallery) | 4 | Real-world experience | Validated connection & intuitiveness |
 
 **Overall Insight:** The project demonstrates how subtle AR augmentation can enhance shared meaning in quiet public settings, bridging physical and digital experiences through empathy-driven design.
 
