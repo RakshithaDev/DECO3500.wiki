@@ -152,7 +152,27 @@ We conducted **scenario-based testing at the UQ Art Museum** with ten participan
 
 Future iterations could explore personalized AR visuals or adaptive soundscapes that respond to collective emotional patterns.
 
-![Add photos of user testing or result chart](path/to/testing-photo.png)
+
+<table>
+  <tr>
+    <td style="padding-right:14px;">
+      <img src="https://raw.githubusercontent.com/RakshithaDev/DECO3500/815a9e5f4990e5bba3e29e3ae81027168aa7087f/Media%20-%20Images/UQ%20museum%20evaluation%201.1%20.jpg?raw=true"
+           alt="UQ Museum Evaluation 1.1"
+           width="400"/>
+    </td>
+    <td style="padding-right:14px;">
+      <img src="https://raw.githubusercontent.com/RakshithaDev/DECO3500/815a9e5f4990e5bba3e29e3ae81027168aa7087f/Media%20-%20Images/UQ%20museum%20evaluation%201.3.jpg?raw=true"
+           alt="UQ Museum Evaluation 1.3"
+           width="400"/>
+    </td>
+    <td>
+      <img src="https://raw.githubusercontent.com/RakshithaDev/DECO3500/815a9e5f4990e5bba3e29e3ae81027168aa7087f/Media%20-%20Images/UQ%20museum%20evaluation%201.2.jpg?raw=true"
+           alt="UQ Museum Evaluation 1.2"
+           width="400"/>
+    </td>
+  </tr>
+</table>
+
 
 ### Exhibition Preparation
 In the final weeks, the team prepared exhibition materials including the poster, brochure, and video. The prototype was hosted on GitHub Pages, and QR codes were displayed beside artworks to enable instant interaction. At the tradeshow, visitors could experience the system live, adding a real social layer to the exhibit.
