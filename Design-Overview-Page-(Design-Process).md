@@ -1,1 +1,122 @@
-nn
+# **Beyond Art: Feel Connected**
+
+## Cover Image
+![Add cover image here](path/to/cover-image.png)
+
+---
+
+## Conference Poster & Prototype
+- **Poster / Promotional Material:** [Add link here]
+- **Prototype Link:** [Add hosted WebAR link here]
+
+**Instructions:** Scan the QR code near an artwork → allow camera access → view or add comments overlayed in AR.
+
+---
+
+## Summary
+**Beyond Art** explores how social mobile computing can strengthen emotional and social connection between gallery visitors, the artwork, and each other. Through subtle, multisensory cues such as AR overlays and ambient sound layers, the experience encourages visitors to quietly express their feelings and observe others’ reflections without interrupting the calm atmosphere of the gallery. The project aims to extend individual emotional moments into collective experiences while maintaining a sense of intimacy and respect for the art.
+
+We focused on designing *adult-friendly, opt-in, co-created* experiences that transform personal impressions into shared meaning. The resulting prototype demonstrates how lightweight, accessible technologies—like WebAR and real-time data capture—can bring subtle social layers to physical art spaces.
+
+---
+
+## Design Process – The Double Diamond Framework
+Our twelve-week design journey followed the **Double Diamond** model: **Discover → Define → Develop → Deliver**. Each phase captured both divergent exploration and convergent synthesis, helping the team move from broad inquiry to a refined, testable concept.
+
+### Double Diamond Overview
+![Add Double Diamond diagram here](path/to/double-diamond.png)
+
+**Diagram Content Guide:**
+- **Discover (Weeks 1–3):** Literature review, user interviews, gallery visits, early insights on emotional connection.
+- **Define (Weeks 4–5):** Synthesised findings, empathy maps, problem statement, and design opportunity.
+- **Develop (Weeks 6–9):** Paper prototype testing, technical exploration (Unity → WebAR), mid-fidelity Figma prototype, and studio feedback.
+- **Deliver (Weeks 10–12):** High-fidelity prototype, user evaluation at UQ Art Museum, final refinement, and exhibition preparation.
+
+---
+
+## 1. Discover (Weeks 1–3)
+We began by investigating how art gallery experiences can inspire emotional connection. Our literature review covered human-computer interaction, AR in museums, and emotional engagement in cultural spaces. This research helped us understand how digital layers can complement, not compete with, physical art.
+
+To ground our findings, we conducted **10 semi-structured interviews** with gallery visitors and art enthusiasts. Participants shared how quiet observation, storytelling, or background music created feelings of empathy and connection. Many expressed that existing interactive elements are often loud or designed for children, highlighting the lack of adult-oriented engagement.
+
+We also visited local galleries to observe user behavior and mapped out existing touchpoints for engagement. Subtle social triggers—such as shared smiles or glances—suggested opportunities for non-verbal interaction, reinforcing our idea of designing an unobtrusive digital layer.
+
+![Add gallery visit or empathy map image](path/to/gallery-visit.png)
+
+---
+
+## 2. Define (Weeks 4–5)
+The team synthesized data through affinity mapping and empathy diagrams, refining our understanding of emotional connection. This process revealed our design challenge: **How might we create adult-friendly, multisensory experiences that allow private reflections to become shared meaning—without disturbing others?**
+
+We identified an opportunity to strengthen the emotional and social dimensions of art experiences through subtle, technology-mediated interactions. Two key concepts emerged:
+
+- **Echo Cards (AR Notes):** Visitors leave short emotional reflections near artworks as visible AR threads.
+- **Chain Music:** Generates layered ambient sound based on visitors’ emotions to create a collective soundscape.
+
+By reviewing **case studies** like *Mozualization*, *Story Station*, and *ArtLens*, we identified a design gap—most existing tools emphasize education or entertainment, not emotional resonance. Our focus shifted toward blending co-creation and reflection through minimal digital augmentation.
+
+![Add concept sketches or diagrams](path/to/concept-sketch.png)
+
+---
+
+## 3. Develop (Weeks 6–9)
+The Develop phase emphasized rapid prototyping and iterative testing. We began with **low-fidelity paper prototypes** to explore the flow and structure of user interaction. Testing with six participants confirmed enthusiasm for shared reflection but revealed confusion in navigation, leading to simplified flows and feedback cues.
+
+### Technical Pivot
+Initially, we explored Unity and AR Foundation for the AR prototype. However, this approach proved too time-intensive and required complex deployment pipelines. We pivoted to **WebAR (MindAR)**, which supported browser-based experiences without installations. This was supported by a **Google Apps Script + Google Sheets** backend for real-time data storage and sharing. The shift allowed faster testing, cross-platform compatibility, and simpler access through QR codes.
+
+### Mid-Fidelity Prototype (Figma)
+We translated our concept into a Figma prototype to visualize the full experience. User tests (8 participants) revealed that participants valued privacy options and clearer feedback upon comment submission. Studio feedback encouraged exploring motivation triggers and methods for visual storytelling through emotion threads.
+
+![Add mid-fi prototype screenshots or testing summary](path/to/prototype-midfi.png)
+
+---
+
+## 4. Deliver (Weeks 10–12)
+The final stage focused on refinement, evaluation, and preparation for real-world testing. Two high-fidelity versions were created: a coded AR version and a browser-based WebAR prototype. Testing confirmed that the WebAR approach provided smoother access and usability.
+
+The final prototype lets users point their phones at an artwork to see a live overlay of visitor reflections and contribute their own comments. These comments appear instantly, forming a living layer of shared meaning that evolves as more users participate.
+
+### Evaluation
+We conducted **scenario-based testing at the UQ Art Museum** with ten participants. Visitors described the experience as *“a quiet way to connect with like-minded viewers”* and noted that seeing others’ thoughts enhanced appreciation for the artwork. Feedback validated our aim of promoting empathy-driven connection without disrupting the physical experience.
+
+Future iterations could explore personalized AR visuals or adaptive soundscapes that respond to collective emotional patterns.
+
+![Add photos of user testing or result chart](path/to/testing-photo.png)
+
+### Exhibition Preparation
+In the final weeks, the team prepared exhibition materials including the poster, brochure, and video. The prototype was hosted on GitHub Pages, and QR codes were displayed beside artworks to enable instant interaction. At the tradeshow, visitors could experience the system live, adding a real social layer to the exhibit.
+
+---
+
+## Team & Collaboration
+| Name | Role / Focus |
+|------|---------------|
+| **Zan** | Team lead, prototype development, user testing coordination, data synthesis, documentation, technical decision-making, project management |
+| **Fay** | Design thinking and design process lead, research and synthesis, UX and interaction design, usability testing, narrative framing, documentation for exhibition |
+| **Andrew** | Graphic design, storyboard and poster layout, branding and visuals, mid-fi prototype visuals, testing support, visual storytelling |
+| **Prisha** | Backend development, API integration, database management, WebAR logic implementation, troubleshooting, performance optimization |
+| **Rakshitha** | Front-end development, UI integration for WebAR, responsive design, collaborative testing, code debugging, deployment setup |
+
+---
+
+## Evaluation Summary
+| Method | Participants | Focus | Outcome |
+|---------|---------------|--------|----------|
+| Interviews | 10 | Emotional triggers in art engagement | Grounded early problem framing |
+| Paper Prototype | 6 | Concept clarity & flow | Selected AR path |
+| Mid-Fi (Figma) | 8 | Usability & interaction flow | Improved feedback & privacy cues |
+| High-Fi (Gallery) | 10 | Real-world experience | Validated connection & intuitiveness |
+
+**Overall Insight:** The project demonstrates how subtle AR augmentation can enhance shared meaning in quiet public settings, bridging physical and digital experiences through empathy-driven design.
+
+---
+
+## References & Links
+- [Add link to interview transcripts folder]
+- [Add link to prototype folder]
+- [Add link to testing photos folder]
+- [Add references or citation list]
+
+---
+
