@@ -9,8 +9,10 @@
 
 ---
 
-## Conference Poster & Prototype
+## Poster & Prototype
 - **Poster / Promotional Material:** [View Poster Folder](https://github.com/RakshithaDev/DECO3500/tree/33b4a78c0ce885f3011e97770ec5ca6634774264/Poster)
+
+- **Promotional Video Link:** [Add hosted WebAR link here]
 
 - **Prototype Link:** [Add hosted WebAR link here]
 
@@ -38,7 +40,7 @@ Our twelve-week design journey followed the **Double Diamond** model: **Discover
 
 
 
-**Diagram Content Guide:**
+**Double Diamond Framework with Timeline:**
 - **Discover (Weeks 1–3):** Literature review, user interviews, gallery visits, early insights on emotional connection.
 - **Define (Weeks 4–5):** Synthesised findings, empathy maps, problem statement, and design opportunity.
 - **Develop (Weeks 6–9):** Paper prototype testing, technical exploration (Unity → WebAR), mid-fidelity Figma prototype, and studio feedback.
