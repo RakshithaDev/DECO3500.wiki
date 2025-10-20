@@ -1,7 +1,10 @@
 # **Beyond Art: Feel . Reflect . Connect**
 
 <img src="https://github.com/RakshithaDev/DECO3500/blob/937308554b3c97701b51a8f9a1763cc7fa732da5/Media%20-%20Images/Cover%20img.jpg?raw=true" 
-     alt="Cover Image" width="500"/>
+     alt="Cover Image" 
+     width="700" 
+     style="display:block; margin: 15px 0;"/>
+
 
 
 ---
@@ -25,8 +28,15 @@ We focused on designing *adult-friendly, opt-in, co-created* experiences that tr
 ## Design Process – The Double Diamond Framework
 Our twelve-week design journey followed the **Double Diamond** model: **Discover → Define → Develop → Deliver**. Each phase captured both divergent exploration and convergent synthesis, helping the team move from broad inquiry to a refined, testable concept.
 
-### Double Diamond Overview
-![Add Double Diamond diagram here](path/to/double-diamond.png)
+<p style="text-align:left;">
+  <img src="https://raw.githubusercontent.com/RakshithaDev/DECO3500/ebc7e546b8dacd531acc42c9ea12e24d04e43693/Media%20-%20Images/Double%20Diamond.png"
+       alt="Double Diamond Framework"
+       width="700"
+       style="display:block; margin: 15px 0;"/>
+</p>
+
+
+
 
 **Diagram Content Guide:**
 - **Discover (Weeks 1–3):** Literature review, user interviews, gallery visits, early insights on emotional connection.
