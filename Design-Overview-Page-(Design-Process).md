@@ -124,7 +124,21 @@ Initially, we explored Unity and AR Foundation for the AR prototype. However, th
 ### Mid-Fidelity Prototype (Figma)
 We translated our concept into a Figma prototype to visualize the full experience. User tests (8 participants) revealed that participants valued privacy options and clearer feedback upon comment submission. Studio feedback encouraged exploring motivation triggers and methods for visual storytelling through emotion threads.
 
-![Add mid-fi prototype screenshots or testing summary](path/to/prototype-midfi.png)
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/RakshithaDev/DECO3500/27e9a9be3dcd61b42fcb6e01b8b1cac3c006379a/Prototypes/Design%20Files/workflow.JPG" 
+       alt="Workflow Diagram" 
+       width="800" 
+       style="border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.1); margin:20px 0;"/>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/RakshithaDev/DECO3500/23a19e228349940b5c79440c50c88620c4f013f7/Media%20-%20Images/figma-prototype2.png" 
+       alt="Figma Prototype 2" 
+       width="800" 
+       style="border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.1); margin:20px 0;"/>
+</p>
+
 
 ---
 
