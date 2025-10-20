@@ -1,12 +1,13 @@
-# **Beyond Art: Feel Connected**
+# **Beyond Art: Feel . Reflect . Connect**
 
 ## Cover Image
-![Add cover image here](path/to/cover-image.png)
+![Cover Image](Media-Images/cover-img.jpg)
+
 
 ---
 
 ## Conference Poster & Prototype
-- **Poster / Promotional Material:** [Add link here]
+- **Poster / Promotional Material:** [Link]
 - **Prototype Link:** [Add hosted WebAR link here]
 
 **Instructions:** Scan the QR code near an artwork → allow camera access → view or add comments overlayed in AR.
