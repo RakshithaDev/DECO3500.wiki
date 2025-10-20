@@ -1,4 +1,4 @@
-# **Beyond Art: Feel . Reflect . Connect**
+# **Beyond Art | Feel Reflect Connect**
 
 <img src="https://github.com/RakshithaDev/DECO3500/blob/937308554b3c97701b51a8f9a1763cc7fa732da5/Media%20-%20Images/Cover%20img.jpg?raw=true" 
      alt="Cover Image" 
@@ -57,6 +57,7 @@ We also visited local galleries to observe user behavior and mapped out existing
 
 ![Add gallery visit or empathy map image](path/to/gallery-visit.png)
 
+
 ---
 
 ## 2. Define (Weeks 4–5)
@@ -69,7 +70,27 @@ We identified an opportunity to strengthen the emotional and social dimensions o
 
 By reviewing **case studies** like *Mozualization*, *Story Station*, and *ArtLens*, we identified a design gap—most existing tools emphasize education or entertainment, not emotional resonance. Our focus shifted toward blending co-creation and reflection through minimal digital augmentation.
 
-![Add concept sketches or diagrams](path/to/concept-sketch.png)
+<table>
+  <tr>
+    <td style="padding-right:14px;">
+      <img src="https://raw.githubusercontent.com/RakshithaDev/DECO3500/cc2917b32156b3c96098dff0b0765963e2152836/Media%20-%20Images/IMG_6391.jpg" 
+           alt="Gallery Visit" 
+           width="380"/>
+    </td>
+    <td style="padding-right:14px;">
+      <img src="https://raw.githubusercontent.com/RakshithaDev/DECO3500/cc2917b32156b3c96098dff0b0765963e2152836/Media%20-%20Images/Imitial%20idea%20conceots.webp" 
+           alt="Initial Idea Concepts" 
+           width="380"/>
+    </td>
+    <td>
+      <img src="https://raw.githubusercontent.com/RakshithaDev/DECO3500/0a49befe75280ad7aa33c8fb70de8b9665e57b97/Media%20-%20Images/initial%20sketches.webp" 
+           alt="Initial Sketches" 
+           width="380"/>
+    </td>
+  </tr>
+</table>
+
+
 
 ---
 
