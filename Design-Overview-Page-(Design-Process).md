@@ -55,21 +55,6 @@ To ground our findings, we conducted **10 semi-structured interviews** with gall
 
 We also visited local galleries to observe user behavior and mapped out existing touchpoints for engagement. Subtle social triggers—such as shared smiles or glances—suggested opportunities for non-verbal interaction, reinforcing our idea of designing an unobtrusive digital layer.
 
-![Add gallery visit or empathy map image](path/to/gallery-visit.png)
-
-
----
-
-## 2. Define (Weeks 4–5)
-The team synthesized data through affinity mapping and empathy diagrams, refining our understanding of emotional connection. This process revealed our design challenge: **How might we create adult-friendly, multisensory experiences that allow private reflections to become shared meaning—without disturbing others?**
-
-We identified an opportunity to strengthen the emotional and social dimensions of art experiences through subtle, technology-mediated interactions. Two key concepts emerged:
-
-- **Echo Cards (AR Notes):** Visitors leave short emotional reflections near artworks as visible AR threads.
-- **Chain Music:** Generates layered ambient sound based on visitors’ emotions to create a collective soundscape.
-
-By reviewing **case studies** like *Mozualization*, *Story Station*, and *ArtLens*, we identified a design gap—most existing tools emphasize education or entertainment, not emotional resonance. Our focus shifted toward blending co-creation and reflection through minimal digital augmentation.
-
 <table>
   <tr>
     <td style="padding-right:14px;">
@@ -90,12 +75,48 @@ By reviewing **case studies** like *Mozualization*, *Story Station*, and *ArtLen
   </tr>
 </table>
 
+---
 
+## 2. Define (Weeks 4–5)
+The team synthesized data through affinity mapping and empathy diagrams, refining our understanding of emotional connection. This process revealed our design challenge: **How might we create adult-friendly, multisensory experiences that allow private reflections to become shared meaning—without disturbing others?**
+
+We identified an opportunity to strengthen the emotional and social dimensions of art experiences through subtle, technology-mediated interactions. Two key concepts emerged:
+
+- **Echo Cards (AR Notes):** Visitors leave short emotional reflections near artworks as visible AR threads.
+- **Chain Music:** Generates layered ambient sound based on visitors’ emotions to create a collective soundscape.
+
+By reviewing **case studies** like *Mozualization*, *Story Station*, and *ArtLens*, we identified a design gap—most existing tools emphasize education or entertainment, not emotional resonance. Our focus shifted toward blending co-creation and reflection through minimal digital augmentation.
 
 ---
 
 ## 3. Develop (Weeks 6–9)
 The Develop phase emphasized rapid prototyping and iterative testing. We began with **low-fidelity paper prototypes** to explore the flow and structure of user interaction. Testing with six participants confirmed enthusiasm for shared reflection but revealed confusion in navigation, leading to simplified flows and feedback cues.
+
+<table>
+  <tr>
+    <td style="padding-right:10px;">
+      <img src="https://raw.githubusercontent.com/RakshithaDev/DECO3500/6110e1b3aacea3236952efd7d0c89e1eb7dc5569/Media%20-%20Images/iterarion%201.3.webp" 
+           alt="Iteration 1.3" 
+           width="270"/>
+    </td>
+    <td style="padding-right:10px;">
+      <img src="https://raw.githubusercontent.com/RakshithaDev/DECO3500/8c66c069b5df6eb3b1358d7aea9a5cbab6d62648/Media%20-%20Images/iteration%201%20testing%201.2.webp" 
+           alt="Iteration 1 Testing 1.2" 
+           width="270"/>
+    </td>
+    <td style="padding-right:10px;">
+      <img src="https://raw.githubusercontent.com/RakshithaDev/DECO3500/83a733a891b74af340bf5b94dbeaaccbeeb34bd9/Media%20-%20Images/iteration%201.2.webp" 
+           alt="Iteration 1.2" 
+           width="270"/>
+    </td>
+    <td>
+      <img src="https://raw.githubusercontent.com/RakshithaDev/DECO3500/83a733a891b74af340bf5b94dbeaaccbeeb34bd9/Media%20-%20Images/itertaion%201%20testing%201.3.webp" 
+           alt="Iteration 1 Testing 1.3" 
+           width="270"/>
+    </td>
+  </tr>
+</table>
+
 
 ### Technical Pivot
 Initially, we explored Unity and AR Foundation for the AR prototype. However, this approach proved too time-intensive and required complex deployment pipelines. We pivoted to **WebAR (MindAR)**, which supported browser-based experiences without installations. This was supported by a **Google Apps Script + Google Sheets** backend for real-time data storage and sharing. The shift allowed faster testing, cross-platform compatibility, and simpler access through QR codes.
