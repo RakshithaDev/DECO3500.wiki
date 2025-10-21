@@ -12,7 +12,7 @@
 ## Poster & Prototype
 - **Poster / Promotional Material:** [View Poster Folder](https://github.com/RakshithaDev/DECO3500/tree/33b4a78c0ce885f3011e97770ec5ca6634774264/Poster)
 
-- **Promotional Video Link:** [Add hosted WebAR link here]
+- **Promotional Video Link:** [Video link](https://uq-my.sharepoint.com/:v:/g/personal/uqzzhan_uq_edu_au/EVRoIgbH93tFlJubimQAWPIBIH4yHXc3jBYCwx-d_OFbTg?e=hFV4cy)
 
 - **Prototype Link:** https://figma-ar-studio-kwatraprisha49.replit.app
 
