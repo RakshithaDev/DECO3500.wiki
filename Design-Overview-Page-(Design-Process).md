@@ -14,7 +14,7 @@
 
 - **Promotional Video Link:** [Add hosted WebAR link here]
 
-- **Prototype Link:** [Add hosted WebAR link here]
+- **Prototype Link:** https://figma-ar-studio-kwatraprisha49.replit.app
 
 **Instructions:** Scan the QR code near an artwork → allow camera access → view or add comments overlayed in AR.
 
