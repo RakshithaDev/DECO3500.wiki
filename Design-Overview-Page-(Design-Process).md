@@ -156,17 +156,17 @@ The coded AR version demonstrates the technical potential for deeper interaction
     <td style="padding-right:14px; vertical-align:top;">
       <img src="https://raw.githubusercontent.com/RakshithaDev/DECO3500/884597ba28475121736d6169902e9c506be3395b/Media%20-%20Images/hi-fi%201.1.jpg" 
            alt="Hi-Fi 1.1"
-           style="height:250px; width:auto; border-radius:6px;"/>
+           style="height:150px; width:auto; border-radius:6px;"/>
     </td>
     <td style="padding-right:14px; vertical-align:top;">
       <img src="https://raw.githubusercontent.com/RakshithaDev/DECO3500/884597ba28475121736d6169902e9c506be3395b/Media%20-%20Images/hi-fi%201.2.jpg" 
            alt="Hi-Fi 1.2"
-           style="height:250px; width:auto; border-radius:6px;"/>
+           style="height:150px; width:auto; border-radius:6px;"/>
     </td>
     <td style="vertical-align:top;">
       <img src="https://raw.githubusercontent.com/RakshithaDev/DECO3500/884597ba28475121736d6169902e9c506be3395b/Media%20-%20Images/hi-fi%201.3.jpg" 
            alt="Hi-Fi 1.3"
-           style="height:250px; width:auto; border-radius:6px;"/>
+           style="height:150px; width:auto; border-radius:6px;"/>
     </td>
   </tr>
 </table>
