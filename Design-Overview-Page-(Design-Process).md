@@ -118,8 +118,14 @@ The Develop phase focused on rapid prototyping and iterative testing. We began w
 
 
 ### Technical Pivot
-Initially, we explored Unity and AR Foundation for the AR prototype. However, this approach proved too time-intensive and required complex deployment pipelines. We pivoted to **WebAR (MindAR)**, which supported browser-based experiences without installations. This was supported by a **Google Apps Script + Google Sheets** backend for real-time data storage and sharing. The shift allowed faster testing, cross-platform compatibility, and simpler access through QR codes.
+Stage 1 – Backend Setup with Google Sheets & Forms
+We began by creating a lightweight backend using Google Forms and Google Sheets, connected through Google Apps Script. This allowed us to collect and store comments in real time, establishing the foundation for user interaction and data handling.
 
+Step 2 – WebAR with MindAR (Hosted on GitHub)
+In the next stage, we developed the AR experience using MindAR, a browser-based AR framework that removed the need for any installations. We began by capturing a glare-free image of the artwork, which was then processed through the MindAR Image Target Compiler to generate the .mind file used for accurate image tracking. The AR scene was designed to overlay interactive comment bubbles and display live data from the Google Sheets backend. The prototype was hosted on GitHub Pages, allowing seamless browser access through QR codes and ensuring smooth cross-platform compatibility for testing and sharing.
+
+Step 3 – Replit for Iteration & Testing
+Finally, we moved to Replit.com for continuous iteration and testing. The initial Figma prototype was uploaded to generate the base layout, followed by several feature enhancements—such as back camera activation, comment and like buttons, share and reply options, artist-specific comments, anonymous posting, emoji reactions, AI-suggested comments, and a bubble effect for interactive engagement. These iterations made the prototype more dynamic and user-friendly. Replit enabled real-time collaboration, faster debugging, and rapid deployment cycles, improving overall workflow efficiency and accessibility.
 ### Mid-Fidelity Prototype (Figma)
 We translated our concept into a Figma prototype to visualize the full experience. User tests (8 participants) revealed that participants valued privacy options and clearer feedback upon comment submission. Studio feedback encouraged exploring motivation triggers and methods for visual storytelling through emotion threads.
 
