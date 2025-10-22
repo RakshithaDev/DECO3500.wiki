@@ -151,22 +151,23 @@ The final prototype allows users to point their phones at an artwork to see a li
 The coded AR version demonstrates the technical potential for deeper interaction, while the WebAR version prioritizes accessibility and ease of use—requiring no app installation and running directly in the browser.
 
 
-<table>
+
+<table style="width:90%; table-layout:fixed;">
   <tr>
-    <td style="padding-right:14px; vertical-align:top;">
+    <td style="padding-right:10px; vertical-align:top; width:30%;">
       <img src="https://raw.githubusercontent.com/RakshithaDev/DECO3500/884597ba28475121736d6169902e9c506be3395b/Media%20-%20Images/hi-fi%201.1.jpg" 
            alt="Hi-Fi 1.1"
-           style="height:150px; width:auto; border-radius:6px;"/>
+           style="height:110px; width:auto; border-radius:6px;"/>
     </td>
-    <td style="padding-right:14px; vertical-align:top;">
+    <td style="padding-right:10px; vertical-align:top; width:30%;">
       <img src="https://raw.githubusercontent.com/RakshithaDev/DECO3500/884597ba28475121736d6169902e9c506be3395b/Media%20-%20Images/hi-fi%201.2.jpg" 
            alt="Hi-Fi 1.2"
-           style="height:150px; width:auto; border-radius:6px;"/>
+           style="height:110px; width:auto; border-radius:6px;"/>
     </td>
-    <td style="vertical-align:top;">
+    <td style="vertical-align:top; width:30%;">
       <img src="https://raw.githubusercontent.com/RakshithaDev/DECO3500/884597ba28475121736d6169902e9c506be3395b/Media%20-%20Images/hi-fi%201.3.jpg" 
            alt="Hi-Fi 1.3"
-           style="height:150px; width:auto; border-radius:6px;"/>
+           style="height:110px; width:auto; border-radius:6px;"/>
     </td>
   </tr>
 </table>
