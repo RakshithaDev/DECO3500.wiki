@@ -1,1 +1,10 @@
-az
+# Prototype 2 – Week 9 Feedback and Actions
+
+## Feedback Summary
+During Week 9, the studio feedback focused on understanding what motivates people to take out their phones and engage with our prototype. We were encouraged to explore triggers such as curiosity, social sharing, or environmental prompts; define clear evaluation methods; refine the delivery flow from onboarding to interaction; decide the core focus of the experience (emotional expression, guided path, or artist commentary); and enhance the social element by enabling visitors to connect or respond to one another.
+
+## Response and Evaluation
+Using a **Human-Centred Design (HCD)** approach, we conducted **scenario-based user testing** at the **UQ Museum** to observe how visitors interacted with the prototype in a realistic gallery context. Four visitors participated, each testing two high-fidelity versions—one **coded from scratch** and another built using **WebAR integrated with Figma**. Through direct observation and post-experience interviews, we found that participants engaged more naturally with the **WebAR prototype**, describing it as more intuitive and better aligned with their expectations for mobile interaction in an art space. Based on this insight, we selected the WebAR version for further refinement and final implementation.
+
+## Implementation and Outcome
+To address the feedback question *“What will lead visitors to use this?”*, we developed a **promo video** and a **storyboard brochure** to attract attention and guide engagement. Both were placed at the tradeshow alongside the prototype to visually communicate the concept and interaction flow. This strategy proved effective—visitors were drawn in by the video, picked up the brochure, and then interacted with **BeyondArt** out of curiosity. The combination of environmental triggers, clear visual cues, and user-centred iteration successfully motivated participation and demonstrated the value of applying HCD principles to refine both engagement and usability.
