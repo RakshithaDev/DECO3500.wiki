@@ -1,10 +1,10 @@
 # Ethical Considerations
 
-**Designing BeyondAR: Feel. Reflect.** Connect.—an interactive AR experience for art galleries—required careful attention to both ethical and practical considerations.
+**Designing BeyondAR: Feel. Reflect.** Connect. An interactive AR experience for art galleries that required careful attention to both ethical and practical considerations.
 Because the project invites visitors to engage, reflect, and share personal thoughts in a semi-public space, we aimed to protect privacy, emotional safety, and inclusivity while ensuring a meaningful and enjoyable social experience.
 
 ### User Consent:
-All user studies and prototype tests were conducted with informed consent. Participants were clearly briefed on the study’s purpose, their voluntary participation, and how data would be handled. No personally identifiable information, such as names, photos, or voice recordings—was stored. All feedback and reflections were anonymised and securely deleted after analysis to prevent any misuse of data.
+All user studies and prototype tests were conducted with informed consent. Participants were clearly briefed on the study’s purpose, their voluntary participation, and how data would be handled. No personally identifiable information, such as names, photos, or voice recordings, was stored. All feedback and reflections were anonymised and securely deleted after analysis to prevent any misuse of data.
 
 ### Social Implications:
 Beyond procedural ethics, the team also reflected on emotional and social implications. The design encourages open sharing, but such openness can sometimes lead to discomfort or unintended judgment. To address this, all prompts were intentionally neutral and reflective rather than evaluative, and feedback was presented through soft visual and textual cues that promote curiosity rather than comparison.
@@ -20,7 +20,7 @@ Physical and technical risks were assessed as low. The AR components were placed
 
 Overall, ethical awareness remained an ongoing process throughout the design journey. The project sought not only to deepen human connection through technology, but to do so with empathy, respect, and care for each participant’s comfort, privacy, and agency.
 
-# Risk Assessment
+# Exclusive Risk Assessment
 
 Deploying an interactive AR system in a public gallery setting presents potential risks across physical, digital, emotional, and social domains. Our team proactively identified and mitigated these risks throughout the design and evaluation process.
 
