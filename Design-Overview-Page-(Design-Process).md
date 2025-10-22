@@ -21,14 +21,14 @@
 ---
 
 ## Summary
-**Beyond Art** explores how social mobile computing can strengthen emotional and social connection between gallery visitors, the artwork, and each other. Through subtle, multisensory cues such as AR overlays and ambient sound layers, the experience encourages visitors to quietly express their feelings and observe others’ reflections without interrupting the calm atmosphere of the gallery. The project aims to extend individual emotional moments into collective experiences while maintaining a sense of intimacy and respect for the art.
+**Beyond Art** explores how social mobile computing can strengthen emotional and social connections between gallery visitors, the artwork, and each other. Through subtle AR overlays that display digital “pebbles” representing visitor reflections, the experience invites people to quietly express their feelings and view other's shared responses without disturbing the calm atmosphere of the gallery. Visitors can react to existing reflections, add their own, or share comments externally, turning personal moments of art appreciation into a gentle, communal dialogue. The project aims to extend individual emotional engagement into a shared experience while preserving intimacy and respect for the artwork.
 
-We focused on designing *adult-friendly, opt-in, co-created* experiences that transform personal impressions into shared meaning. The resulting prototype demonstrates how lightweight, accessible technologies—like WebAR and real-time data capture—can bring subtle social layers to physical art spaces.
+We focused on designing opt-in, co-created experiences that make it easy for adults to turn personal impressions into shared meaning. The prototype shows how accessible tools like WebAR and lightweight data capture can add subtle social interaction to physical art spaces.
 
 ---
 
-## Design Process – The Double Diamond Framework
-Our twelve-week design journey followed the **Double Diamond** model: **Discover → Define → Develop → Deliver**. Each phase captured both divergent exploration and convergent synthesis, helping the team move from broad inquiry to a refined, testable concept.
+## Design Process - The Double Diamond Framework
+Our twelve-week design journey followed the **Double Diamond** [1] model: **Discover → Define → Develop → Deliver**. Each phase captured both divergent exploration and convergent synthesis, helping the team move from broad inquiry to a refined, testable concept.
 
 <p style="text-align:left;">
   <img src="https://raw.githubusercontent.com/RakshithaDev/DECO3500/ebc7e546b8dacd531acc42c9ea12e24d04e43693/Media%20-%20Images/Double%20Diamond.png"
