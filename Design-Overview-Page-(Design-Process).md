@@ -143,12 +143,16 @@ We translated our concept into a Figma prototype to visualize the full experienc
 ---
 
 ## 4. Deliver (Weeks 10–12)
-The final stage focused on refinement, evaluation, and preparation for real-world testing. Two high-fidelity versions were created: a coded AR version and a browser-based WebAR prototype. Testing confirmed that the WebAR approach provided smoother access and usability.
 
-The final prototype lets users point their phones at an artwork to see a live overlay of visitor reflections and contribute their own comments. These comments appear instantly, forming a living layer of shared meaning that evolves as more users participate.
+The final stage focused on refinement, evaluation, and preparation for real-world testing. Two high-fidelity versions were created: a coded AR prototype and a browser-based WebAR version. Testing confirmed that the WebAR approach provided smoother access and better usability.
+
+### High-Fidelity Prototype (AR Coded / WebAR)
+The final prototype allows users to point their phones at an artwork to see a live overlay of visitor reflections and contribute their own comments. These reflections appear instantly, forming a living layer of shared meaning that grows as more visitors participate.  
+The coded AR version demonstrates the technical potential for deeper interaction, while the WebAR version prioritizes accessibility and ease of use—requiring no app installation and running directly in the browser.
 
 ### Evaluation
-We conducted **scenario-based testing at the UQ Art Museum** with ten participants. Visitors described the experience as *“a quiet way to connect with like-minded viewers”* and noted that seeing others’ thoughts enhanced appreciation for the artwork. Feedback validated our aim of promoting empathy-driven connection without disrupting the physical experience.
+We conducted **scenario-based testing at the UQ Art Museum** with ten participants. Visitors described the experience as *“a quiet way to connect with like-minded viewers”* and noted that seeing others’ thoughts enhanced their appreciation of the artwork. Feedback validated our aim of fostering empathy-driven connection without disrupting the physical or emotional experience of the gallery.
+
 
 
 <table>
