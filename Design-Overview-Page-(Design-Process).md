@@ -85,12 +85,12 @@ We identified an opportunity to strengthen the emotional and social dimensions o
 - **Echo Cards (AR Notes):** Visitors leave short emotional reflections near artworks as visible AR threads.
 - **Chain Music:** Generates layered ambient sound based on visitors’ emotions to create a collective soundscape.
 
-By reviewing **case studies** like *Mozualization*, *Story Station*, and *ArtLens*, we identified a design gap—most existing tools emphasize education or entertainment, not emotional resonance. Our focus shifted toward blending co-creation and reflection through minimal digital augmentation.
+By reviewing **case studies** like *Mozualization* [5], *Story Station* [6], and *ArtLens* [7], we identified a design gap, most existing tools focus on education or entertainment rather than emotional connection. Our approach shifted toward co-creation and reflection, allowing visitors to shape shared meaning through minimal digital augmentation.
 
 ---
 
 ## 3. Develop (Weeks 6–9)
-The Develop phase emphasized rapid prototyping and iterative testing. We began with **low-fidelity paper prototypes** to explore the flow and structure of user interaction. Testing with six participants confirmed enthusiasm for shared reflection but revealed confusion in navigation, leading to simplified flows and feedback cues.
+The Develop phase focused on rapid prototyping and iterative testing. We began with low fidelity paper prototypes to explore different interaction ideas and test the overall flow of the experience. Participants responded positively to the concept of shared reflections, but feedback highlighted that the AR interaction felt more intuitive and engaging than other tested music idea. Based on this, we decided to move forward with the AR-based concept, refining the flow and feedback cues for greater clarity.
 
 <table>
   <tr>
@@ -150,7 +150,10 @@ The final prototype lets users point their phones at an artwork to see a live ov
 ### Evaluation
 We conducted **scenario-based testing at the UQ Art Museum** with ten participants. Visitors described the experience as *“a quiet way to connect with like-minded viewers”* and noted that seeing others’ thoughts enhanced appreciation for the artwork. Feedback validated our aim of promoting empathy-driven connection without disrupting the physical experience.
 
-Future iterations could explore personalized AR visuals or adaptive soundscapes that respond to collective emotional patterns.
+### Future Iterations
+
+Future iterations could include **personalized AR visuals**, such as filter options that allow visitors to choose which reflections or comment clusters to view when many are present.  
+This would help manage visual density and keep the experience focused and meaningful.
 
 
 <table>
