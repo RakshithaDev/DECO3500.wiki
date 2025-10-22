@@ -1,7 +1,9 @@
-<h1 style="margin-bottom:0; padding-bottom:0;">Beyond Art | Feel . Reflect . Connect</h1>
+<h1 style="margin-bottom:0; padding-bottom:0;">
+Beyond Art | Feel . Reflect . Connect
+</h1>
 
 <div style="text-align:center; margin-top:-10px; margin-bottom:0; padding:0;">
-  <img src="https://github.com/RakshithaDev/DECO3500/blob/20b2b147b434d153b82b272196d146f0e042b419/Media%20-%20Images/Cover%20Imgage%20-%20Team%202CoDeRs.jpg?raw=true"
+  <img src="https://github.com/RakshithaDev/DECO3500/blob/3aab3bfe3f748ee4f0417c8094031c1857c027db/Media%20-%20Images/Cover%20Imgage%20-%20Team%202CoDeRs.jpg?raw=true"
        alt="Cover Image"
        style="max-width:100%; height:auto; margin:0; padding:0;"/>
 </div>
@@ -12,7 +14,8 @@
 - **Promotional Video Link:** [Video link](https://uq-my.sharepoint.com/:v:/g/personal/uqzzhan_uq_edu_au/EVRoIgbH93tFlJubimQAWPIBIH4yHXc3jBYCwx-d_OFbTg?e=hFV4cy)  
 - **Prototype Link:** https://figma-ar-studio-kwatraprisha49.replit.app  
 
-**Instructions:** Scan the QR code near an artwork → allow camera access → view or add comments overlayed in AR.
+**Instructions:** Scan the QR code near an artwork → allow camera access → view or add comments overlaid in AR.
+
 
 ----
 
