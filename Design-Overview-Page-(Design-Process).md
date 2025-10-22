@@ -199,7 +199,7 @@ These directions would strengthen the social fabric of the experience moving fro
 ## Team & Collaboration
 | Name | Role / Focus |
 |------|---------------|
-| **Zan** | Team lead, prototype development, user testing coordination, data synthesis, documentation, creative-lead, project management |
+| **Zan** | Team lead, prototype design, user testing coordination, data synthesis, documentation, creative-lead, project management |
 | **Fay** | Design thinking and design process lead, research and synthesis, UX and interaction design, usability testing, narrative framing, documentation for exhibition |
 | **Andrew** | Graphic design, storyboard and poster layout, branding and visuals, mid-fi prototype visuals, testing support, visual storytelling |
 | **Prisha** | Backend development, API integration, database management, WebAR logic implementation, code debugging, troubleshooting, performance optimization |
