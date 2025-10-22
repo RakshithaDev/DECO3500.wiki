@@ -1,6 +1,7 @@
 # **Beyond Art | Feel . Reflect . Connect**
 
-![Cover Image](https://github.com/RakshithaDev/DECO3500/blob/a295ebf2c6dfdd5b2bf005e91563cdf8a30ba5b8/Media%20-%20Images/Cover%20Imgage%20-%20Team%202CoDeRs.jpg?raw=true)
+![Cover Image](https://github.com/RakshithaDev/DECO3500/blob/20b2b147b434d153b82b272196d146f0e042b419/Media%20-%20Images/Cover%20Imgage%20-%20Team%202CoDeRs.jpg?raw=true)
+
 
 
 ## Poster & Prototype
