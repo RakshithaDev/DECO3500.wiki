@@ -14,7 +14,7 @@ Physical and environmental risks:
 Because visitors move within shared gallery spaces, we ensured that the AR experience would not obstruct movement or create distraction-related hazards. Prototypes were positioned safely, with clear signage and staff supervision during testing sessions.
 
 Digital and privacy risks:
-The system temporarily processes user-generated reflections and visual input. To prevent privacy breaches, no personal data or identifiable imagery was stored. All test data were anonymised and securely deleted after analysis.
+The system temporarily processes user-generated reflections and visual input. To prevent privacy breaches, no personal data or identifiable imagery was stored. All test data would be remained anonymous and securely deleted after analysis.
 
 Emotional and social risks:
 As the experience invites public participation and shared expression, there is an inherent possibility of uncontrolled social dynamics. For example, visitors leaving negative or insensitive comments that could affect others’ experience. To minimise this, content moderation filters and gentle design cues were implemented, and the interaction flow discourages judgmental or competitive behaviour. Participation remained optional, and visitors could choose to observe instead of contribute.
