@@ -204,6 +204,25 @@ We conducted **scenario-based testing at the UQ Art Museum** with ten participan
 ### Tradeshow Preparation
 In the final weeks, the team prepared exhibition materials including the poster, brochure, and video. The prototype was hosted on GitHub Pages, and QR codes were displayed beside artworks to enable instant interaction. At the tradeshow, visitors could experience the system live, adding a real social layer to the exhibit.
 
+<div style="display:flex; justify-content:center; align-items:center; gap:10px; flex-wrap:wrap; margin:0; padding:0;">
+  <img src="https://github.com/RakshithaDev/DECO3500/blob/8416e5b6eb2d10544106f9713e55ef7859d1ea59/Media%20-%20Images/Tradeshow%201.1.webp?raw=true" 
+       alt="Tradeshow 1.1" 
+       style="width:24%; height:auto; border-radius:8px;"/>
+
+  <img src="https://github.com/RakshithaDev/DECO3500/blob/8416e5b6eb2d10544106f9713e55ef7859d1ea59/Media%20-%20Images/Tradeshow%201.2.webp?raw=true" 
+       alt="Tradeshow 1.2" 
+       style="width:24%; height:auto; border-radius:8px;"/>
+
+  <img src="https://github.com/RakshithaDev/DECO3500/blob/8416e5b6eb2d10544106f9713e55ef7859d1ea59/Media%20-%20Images/Tradeshow%201.4.webp?raw=true" 
+       alt="Tradeshow 1.4" 
+       style="width:24%; height:auto; border-radius:8px;"/>
+
+  <img src="https://github.com/RakshithaDev/DECO3500/blob/8416e5b6eb2d10544106f9713e55ef7859d1ea59/Media%20-%20Images/Tradeshow%201.6.webp?raw=true" 
+       alt="Tradeshow 1.6" 
+       style="width:24%; height:auto; border-radius:8px;"/>
+</div>
+
+
 ---
 
 ## Future Direction
