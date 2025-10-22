@@ -1,16 +1,20 @@
-# **Beyond Art | Feel . Reflect . Connect**
+<h1 style="margin-bottom:0; padding-bottom:0;">Beyond Art | Feel . Reflect . Connect</h1>
 
-![Cover Image](https://github.com/RakshithaDev/DECO3500/blob/20b2b147b434d153b82b272196d146f0e042b419/Media%20-%20Images/Cover%20Imgage%20-%20Team%202CoDeRs.jpg?raw=true)
-## Poster & Prototype
-- **Poster / Promotional Material:** [View Poster Folder](https://github.com/RakshithaDev/DECO3500/tree/33b4a78c0ce885f3011e97770ec5ca6634774264/Poster)
+<div style="text-align:center; margin-top:-10px; margin-bottom:0; padding:0;">
+  <img src="https://github.com/RakshithaDev/DECO3500/blob/20b2b147b434d153b82b272196d146f0e042b419/Media%20-%20Images/Cover%20Imgage%20-%20Team%202CoDeRs.jpg?raw=true"
+       alt="Cover Image"
+       style="max-width:100%; height:auto; margin:0; padding:0;"/>
+</div>
 
-- **Promotional Video Link:** [Video link](https://uq-my.sharepoint.com/:v:/g/personal/uqzzhan_uq_edu_au/EVRoIgbH93tFlJubimQAWPIBIH4yHXc3jBYCwx-d_OFbTg?e=hFV4cy)
+<h2 style="margin-top:10px;">Poster & Prototype</h2>
 
-- **Prototype Link:** https://figma-ar-studio-kwatraprisha49.replit.app
+- **Poster / Promotional Material:** [View Poster Folder](https://github.com/RakshithaDev/DECO3500/tree/33b4a78c0ce885f3011e97770ec5ca6634774264/Poster)  
+- **Promotional Video Link:** [Video link](https://uq-my.sharepoint.com/:v:/g/personal/uqzzhan_uq_edu_au/EVRoIgbH93tFlJubimQAWPIBIH4yHXc3jBYCwx-d_OFbTg?e=hFV4cy)  
+- **Prototype Link:** https://figma-ar-studio-kwatraprisha49.replit.app  
 
 **Instructions:** Scan the QR code near an artwork → allow camera access → view or add comments overlayed in AR.
 
----
+----
 
 ## Summary
 **Beyond Art** explores how social mobile computing can strengthen emotional and social connections between gallery visitors, the artwork, and each other. Through subtle AR overlays that display digital “pebbles” representing visitor reflections, the experience invites people to quietly express their feelings and view other's shared responses without disturbing the calm atmosphere of the gallery. Visitors can react to existing reflections, add their own, or share comments externally, turning personal moments of art appreciation into a gentle, communal dialogue. The project aims to extend individual emotional engagement into a shared experience while preserving intimacy and respect for the artwork.
