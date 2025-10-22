@@ -26,7 +26,7 @@ Because visitors move freely within shared spaces, we ensured that the AR instal
 The system temporarily processes user-generated reflections and visual input. To prevent any privacy breaches, no personal data or identifiable imagery was stored. All testing data were anonymised and securely deleted after analysis.
 
 ### Emotional and social risks:
-As the experience encourages public participation and shared expression, there is an inherent risk of uncontrolled social dynamics—for example, visitors posting negative or insensitive comments that could affect others. To mitigate this, content moderation filters, gentle design cues, and a non-competitive interaction flow were introduced. Participation was entirely voluntary, and visitors could choose to observe rather than contribute.
+As the experience encourages public participation and shared expression, there is an inherent risk of uncontrolled social dynamics. For example, visitors posting negative or insensitive comments that could affect others. To mitigate this, content moderation filters, gentle design cues, and a non-competitive interaction flow were introduced. Participation was entirely voluntary, and visitors could choose to observe rather than contribute.
 
 ### Technical risks:
 Unexpected system crashes or AR tracking errors could interrupt the experience. To address this, backup devices and manual restart procedures were prepared for both testing and exhibition sessions.
