@@ -181,26 +181,27 @@ We conducted **scenario-based testing at the UQ Art Museum** with ten participan
 
 <table>
   <tr>
-    <td style="padding-right:14px; vertical-align:top;">
-      <img src="https://raw.githubusercontent.com/RakshithaDev/DECO3500/884597ba28475121736d6169902e9c506be3395b/Media%20-%20Images/hi-fi%201.1.jpg" 
-           alt="Hi-Fi 1.1"
-           style="height:175px; width:auto; border-radius:6px;"/>
+    <td style="padding-right:16px;">
+      <img src="https://raw.githubusercontent.com/RakshithaDev/DECO3500/815a9e5f4990e5bba3e29e3ae81027168aa7087f/Media%20-%20Images/UQ%20museum%20evaluation%201.1%20.jpg?raw=true"
+           alt="UQ Museum Evaluation 1.1"
+           width="450"/>
     </td>
-    <td style="padding-right:14px; vertical-align:top;">
-      <img src="https://raw.githubusercontent.com/RakshithaDev/DECO3500/884597ba28475121736d6169902e9c506be3395b/Media%20-%20Images/hi-fi%201.2.jpg" 
-           alt="Hi-Fi 1.2"
-           style="height:175px; width:auto; border-radius:6px;"/>
+    <td style="padding-right:16px;">
+      <img src="https://raw.githubusercontent.com/RakshithaDev/DECO3500/3157bc55f0c43a37a24e7088984c1ba417c54bda/Media%20-%20Images/UQ%20museum%20evaluation%201.3.jpg?raw=true"
+           alt="UQ Museum Evaluation 1.3"
+           width="450"/>
     </td>
-    <td style="vertical-align:top;">
-      <img src="https://raw.githubusercontent.com/RakshithaDev/DECO3500/884597ba28475121736d6169902e9c506be3395b/Media%20-%20Images/hi-fi%201.3.jpg" 
-           alt="Hi-Fi 1.3"
-           style="height:175px; width:auto; border-radius:6px;"/>
+    <td>
+      <img src="https://raw.githubusercontent.com/RakshithaDev/DECO3500/815a9e5f4990e5bba3e29e3ae81027168aa7087f/Media%20-%20Images/UQ%20museum%20evaluation%201.2.jpg?raw=true"
+           alt="UQ Museum Evaluation 1.2"
+           width="450"/>
     </td>
   </tr>
 </table>
 
 
-### Exhibition Preparation
+
+### Tradeshow Preparation
 In the final weeks, the team prepared exhibition materials including the poster, brochure, and video. The prototype was hosted on GitHub Pages, and QR codes were displayed beside artworks to enable instant interaction. At the tradeshow, visitors could experience the system live, adding a real social layer to the exhibit.
 
 ---
