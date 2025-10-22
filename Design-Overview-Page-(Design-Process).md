@@ -41,19 +41,19 @@ Our twelve-week design journey followed the **Double Diamond** [1] model: **Disc
 
 
 **Double Diamond Framework with Timeline:**
-- **Discover (Weeks 1–3):** Literature review, user interviews, gallery visits, early insights on emotional connection.
-- **Define (Weeks 4–5):** Synthesised findings, empathy maps, problem statement, and design opportunity.
-- **Develop (Weeks 6–9):** Paper prototype testing, technical exploration (Unity → WebAR), mid-fidelity Figma prototype, and studio feedback.
-- **Deliver (Weeks 10–12):** High-fidelity prototype, user evaluation at UQ Art Museum, final refinement, and exhibition preparation.
+- **Discover (Weeks 1–3):** Literature review, user interviews, gallery visits, early insights on social connection in art gallery/modern art museums
+- **Define (Weeks 4–5):** Synthesised findings, empathy maps, problem statement, and design opportunity
+- **Develop (Weeks 6–9):** Paper prototype testing, technical exploration (Unity → WebAR), mid-fidelity Figma prototype, mid-fi prototype testing and studio presentation and feedback
+- **Deliver (Weeks 10–12):** High-fidelity prototype and testing, user evaluation at UQ Art Museum, final refinement, and exhibition preparation and tradeshow delivery
 
 ---
 
 ## 1. Discover (Weeks 1–3)
-We began by investigating how art gallery experiences can inspire emotional connection. Our literature review covered human-computer interaction, AR in museums, and emotional engagement in cultural spaces. This research helped us understand how digital layers can complement, not compete with, physical art.
+We began by investigating how art gallery experiences can inspire emotional connection. Our literature review covered human-computer interaction [2], AR in museums [3], and emotional engagement in cultural spaces. This research helped us understand how digital layers can complement, not compete with, physical art.
 
 To ground our findings, we conducted **10 semi-structured interviews** with gallery visitors and art enthusiasts. Participants shared how quiet observation, storytelling, or background music created feelings of empathy and connection. Many expressed that existing interactive elements are often loud or designed for children, highlighting the lack of adult-oriented engagement.
 
-We also visited local galleries to observe user behavior and mapped out existing touchpoints for engagement. Subtle social triggers—such as shared smiles or glances—suggested opportunities for non-verbal interaction, reinforcing our idea of designing an unobtrusive digital layer.
+We also visited local galleries to observe user behavior and mapped out existing touchpoints for engagement. Subtle social triggers such as shared smiles or glances, suggested opportunities for non-verbal interaction, reinforcing our idea of designing an unobtrusive digital layer.
 
 <table>
   <tr>
@@ -77,7 +77,7 @@ We also visited local galleries to observe user behavior and mapped out existing
 
 ---
 
-## 2. Define (Weeks 4–5)
+## 2. Define (Weeks 4-5)
 The team synthesized data through affinity mapping and empathy diagrams, refining our understanding of emotional connection. This process revealed our design challenge: **How might we create adult-friendly, multisensory experiences that allow private reflections to become shared meaning—without disturbing others?**
 
 We identified an opportunity to strengthen the emotional and social dimensions of art experiences through subtle, technology-mediated interactions. Two key concepts emerged:
