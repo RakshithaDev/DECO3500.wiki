@@ -1,10 +1,18 @@
 # Ethical Consideration
 
-Designing an interactive AR experience in a public gallery required careful attention to privacy, consent, and inclusivity. Since our system invites visitors to share reflections and interact socially, we considered how to protect user data and ensure that participation remains voluntary and comfortable.
+**Designing BeyondAR:** **Feel. Reflect. Connect.** An interactive AR experience for art galleries—required careful attention to both ethical and practical risks. Because the project invites visitors to engage, reflect, and share personal thoughts in a semi-public space, we considered how to protect privacy, emotional safety, and inclusivity while ensuring a meaningful social experience.
 
-We also reflected on the emotional impact of the experience. Because the project aims to foster authentic expression and social connection, we avoided prompts that might pressure participants to disclose sensitive thoughts or compare themselves with others. Visual and auditory feedback was designed to remain neutral and supportive rather than judgmental.
+All user studies and prototype tests were conducted with informed consent. Participants were briefed on the study’s purpose, their voluntary involvement, and the handling of any data collected. No personally identifiable information such as names, photos, or voice recordings was stored. All feedback and reflections were anonymised and deleted after analysis to prevent data misuse.
 
-Finally, accessibility and equity were central to our approach. We ensured that interactions were intuitive, non-intrusive, and inclusive for people of different ages, languages, and comfort levels with technology. The goal was to use technology to enhance empathy and shared experience, not to create exclusion or surveillance.
+Beyond procedural ethics, the team also reflected on emotional and social implications. The design encourages open sharing, but such openness may expose participants to potential discomfort or unintended judgment. To mitigate this, prompts were crafted to be neutral and reflective rather than evaluative, and feedback was presented in soft visual and textual forms that invited curiosity without comparison.
+
+Because the system allows users to share comments or emotional responses in public view, there was a potential for uncontrolled social behaviour. For instance, visitors leaving negative or insensitive remarks that could affect others’ experiences. To reduce this risk, moderation mechanisms, gentle design cues, and time-limited displays were implemented. Visitors could also opt out of interaction and simply observe.
+
+Accessibility and inclusivity were also key considerations. The experience was designed to be approachable to a wide range of visitors regardless of age, language, or technical background. Interfaces were kept simple, gestures intuitive, and sensory feedback balanced to avoid overstimulation or exclusion.
+
+Physical and technical risks were assessed as low. The AR components were positioned safely in the exhibition environment, avoiding blockage or distraction. Backup devices and restart protocols were prepared in case of software malfunction.
+
+Overall, ethical and risk assessments were ongoing throughout the design process. The project sought not only to deepen human connection through technology, but to do so with empathy, respect, and care for every participant’s comfort, privacy, and agency.
 
 # Risk Assessment
 
