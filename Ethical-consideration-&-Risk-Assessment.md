@@ -8,18 +8,18 @@ Finally, accessibility and equity were central to our approach. We ensured that 
 
 # Risk Assessment
 
-Developing and deploying an interactive AR system in a public art gallery involves several potential risks related to safety, privacy, and usability. Our team identified and managed these risks throughout the design and testing phases.
+Deploying an interactive AR system in a public art gallery presents potential risks across physical, digital, emotional, and social domains. Our team carefully identified and mitigated these risks throughout the design and evaluation process.
 
 Physical and environmental risks:
-Since participants interacted in shared gallery spaces, we ensured that the AR experience did not obstruct walking paths or cause distraction that might lead to accidents. Clear spatial boundaries and visible signage were maintained during all prototype trials.
+Because visitors move within shared gallery spaces, we ensured that the AR experience would not obstruct movement or create distraction-related hazards. Prototypes were positioned safely, with clear signage and staff supervision during testing sessions.
 
 Digital and privacy risks:
-As the system temporarily captures user inputs and reflections, we minimised the risk of data misuse by avoiding storage of identifiable information. Any image or text data used for testing was stored locally and deleted after evaluation.
+The system temporarily processes user-generated reflections and visual input. To prevent privacy breaches, no personal data or identifiable imagery was stored. All test data were anonymised and securely deleted after analysis.
 
 Emotional and social risks:
-We recognised that public participation could make some visitors feel self-conscious. To reduce discomfort, all activities were optional and designed to encourage open-ended engagement rather than performance or comparison.
+As the experience invites public participation and shared expression, there is an inherent possibility of uncontrolled social dynamics. For example, visitors leaving negative or insensitive comments that could affect others’ experience. To minimise this, content moderation filters and gentle design cues were implemented, and the interaction flow discourages judgmental or competitive behaviour. Participation remained optional, and visitors could choose to observe instead of contribute.
 
 Technical risks:
-Hardware or software failure could interrupt the experience during exhibitions. To mitigate this, we conducted multiple rounds of testing, prepared backup devices, and implemented simple restart procedures.
+Possible system crashes or AR tracking errors could disrupt the experience. To address this, backup devices and manual restart procedures were prepared for all testing and exhibition setups.
 
-Overall, potential risks were assessed as low and were continuously monitored to ensure the safety, comfort, and privacy of all participants.
+Overall, identified risks were assessed as low to moderate and were continuously monitored to maintain visitor safety, emotional comfort, and respectful interaction within the gallery environment.
