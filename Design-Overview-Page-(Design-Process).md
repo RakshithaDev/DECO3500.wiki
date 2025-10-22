@@ -1,10 +1,10 @@
 # **Beyond Art | Feel . Reflect . Connect**
 
-<img src="https://github.com/RakshithaDev/DECO3500/blob/937308554b3c97701b51a8f9a1763cc7fa732da5/Media%20-%20Images/Cover%20img.jpg?raw=true" 
+[<img src="https://github.com/RakshithaDev/DECO3500/blob/937308554b3c97701b51a8f9a1763cc7fa732da5/Media%20-%20Images/Cover%20img.jpg?raw=true" 
      alt="Cover Image" 
      width="700" 
      style="display:block; margin: 15px 0;"/>
-
+](https://github.com/RakshithaDev/DECO3500/blob/a295ebf2c6dfdd5b2bf005e91563cdf8a30ba5b8/Media%20-%20Images/Cover%20Imgage%20-%20Team%202CoDeRs.jpg)
 
 
 
