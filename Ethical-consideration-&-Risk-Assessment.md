@@ -10,16 +10,16 @@ Finally, accessibility and equity were central to our approach. We ensured that 
 
 Deploying an interactive AR system in a public art gallery presents potential risks across physical, digital, emotional, and social domains. Our team carefully identified and mitigated these risks throughout the design and evaluation process.
 
-Physical and environmental risks:
+**Physical and environmental risks:**
 Because visitors move within shared gallery spaces, we ensured that the AR experience would not obstruct movement or create distraction-related hazards. Prototypes were positioned safely, with clear signage and staff supervision during testing sessions.
 
-Digital and privacy risks:
+**Digital and privacy risks:**
 The system temporarily processes user-generated reflections and visual input. To prevent privacy breaches, no personal data or identifiable imagery was stored. All test data would be remained anonymous and securely deleted after analysis.
 
-Emotional and social risks:
+**Emotional and social risks:**
 As the experience invites public participation and shared expression, there is an inherent possibility of uncontrolled social dynamics. For example, visitors leaving negative or insensitive comments that could affect others’ experience. To minimise this, content moderation filters and gentle design cues were implemented, and the interaction flow discourages judgmental or competitive behaviour. Participation remained optional, and visitors could choose to observe instead of contribute.
 
-Technical risks:
+**Technical risks:**
 Possible system crashes or AR tracking errors could disrupt the experience. To address this, backup devices and manual restart procedures were prepared for all testing and exhibition setups.
 
 Overall, identified risks were assessed as low to moderate and were continuously monitored to maintain visitor safety, emotional comfort, and respectful interaction within the gallery environment.
