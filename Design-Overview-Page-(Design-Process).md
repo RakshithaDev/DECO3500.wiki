@@ -151,7 +151,7 @@ The final prototype allows users to point their phones at an artwork to see a li
 The coded AR version demonstrates the technical potential for deeper interaction, while the WebAR version prioritizes accessibility and ease of use—requiring no app installation and running directly in the browser.
 
 ### Evaluation
-We conducted **scenario-based testing at the UQ Art Museum** with ten participants. Visitors described the experience as *“a quiet way to connect with like-minded viewers”* and noted that seeing others’ thoughts enhanced their appreciation of the artwork. Feedback validated our aim of fostering empathy-driven connection without disrupting the physical or emotional experience of the gallery.
+We conducted **scenario-based testing at the UQ Art Museum** with ten participants. Visitors described the experience as *“a quiet way to connect with like-minded visitors”* and noted that seeing others’ thoughts enhanced their appreciation of the artwork. Feedback validated our aim of fostering empathy-driven connection without disrupting the physical or emotional experience of the gallery.
 
 
 
@@ -199,10 +199,10 @@ These directions would strengthen the social fabric of the experience moving fro
 ## Team & Collaboration
 | Name | Role / Focus |
 |------|---------------|
-| **Zan** | Team lead, prototype development, user testing coordination, data synthesis, documentation, technical decision-making, project management |
+| **Zan** | Team lead, prototype development, user testing coordination, data synthesis, documentation, creative-lead, project management |
 | **Fay** | Design thinking and design process lead, research and synthesis, UX and interaction design, usability testing, narrative framing, documentation for exhibition |
 | **Andrew** | Graphic design, storyboard and poster layout, branding and visuals, mid-fi prototype visuals, testing support, visual storytelling |
-| **Prisha** | Backend development, API integration, database management, WebAR logic implementation, troubleshooting, performance optimization |
+| **Prisha** | Backend development, API integration, database management, WebAR logic implementation, code debugging, troubleshooting, performance optimization |
 | **Rakshitha** | Front-end development, UI integration for WebAR, responsive design, collaborative testing, code debugging, deployment setup |
 
 ---
