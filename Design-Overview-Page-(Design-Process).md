@@ -150,11 +150,6 @@ The final prototype lets users point their phones at an artwork to see a live ov
 ### Evaluation
 We conducted **scenario-based testing at the UQ Art Museum** with ten participants. Visitors described the experience as *“a quiet way to connect with like-minded viewers”* and noted that seeing others’ thoughts enhanced appreciation for the artwork. Feedback validated our aim of promoting empathy-driven connection without disrupting the physical experience.
 
-### Future Iterations
-
-Future iterations could include **personalized AR visuals**, such as filter options that allow visitors to choose which reflections or comment clusters to view when many are present.  
-This would help manage visual density and keep the experience focused and meaningful.
-
 
 <table>
   <tr>
@@ -177,11 +172,25 @@ This would help manage visual density and keep the experience focused and meanin
 </table>
 
 
-
 ### Exhibition Preparation
 In the final weeks, the team prepared exhibition materials including the poster, brochure, and video. The prototype was hosted on GitHub Pages, and QR codes were displayed beside artworks to enable instant interaction. At the tradeshow, visitors could experience the system live, adding a real social layer to the exhibit.
 
 ---
+
+## Future Direction
+
+Future development could explore deeper personalization and meaningful social connections between visitors through enhanced data visualization and interaction features.
+
+- **Comment Filtering System:**  
+  Introduce an AR-based filtering option that lets visitors choose which types of reflections to view — for example, comments by artists, curators, or fellow visitors. When many reflections appear around an artwork, this feature would help reduce clutter and allow users to focus on the perspectives most relevant or interesting to them.
+
+- **Visitor Connection Mapping:**  
+  Enable visitors to explore a “comment trail” of others whose reflections they found meaningful. If a visitor resonates with someone’s comment, they could view which other artworks that person has responded to and what emotions or insights they shared there. This could reveal overlapping interests and emotional patterns among gallery visitors.
+
+These directions would strengthen the social fabric of the experience moving from shared reflection to subtle connection while keeping the gallery environment calm, private, and respectful.
+
+
+----
 
 ## Team & Collaboration
 | Name | Role / Focus |
