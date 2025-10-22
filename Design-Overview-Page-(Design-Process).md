@@ -41,10 +41,10 @@ Our twelve-week design journey followed the **Double Diamond** [1] model: **Disc
 
 
 **Double Diamond Framework with Timeline:**
-- **Discover (Weeks 1–3):** Literature review, user interviews, gallery visits, early insights on social connection in art gallery/modern art museums
-- **Define (Weeks 4–5):** Synthesised findings, empathy maps, problem statement, and design opportunity
-- **Develop (Weeks 6–9):** Paper prototype testing, technical exploration (Unity → WebAR), mid-fidelity Figma prototype, mid-fi prototype testing and studio presentation and feedback
-- **Deliver (Weeks 10–12):** High-fidelity prototype and testing, user evaluation at UQ Art Museum, final refinement, and exhibition preparation and tradeshow delivery
+- **Discover (Weeks 1-3):** Literature review, user interviews, gallery visits, early insights on social connection in art gallery/modern art museums
+- **Define (Weeks 4-5):** Synthesised findings, empathy maps, problem statement, and design opportunity
+- **Develop (Weeks 6-9):** Paper prototype testing, technical exploration (Unity → WebAR), mid-fidelity Figma prototype, mid-fi prototype testing and studio presentation and feedback
+- **Deliver (Weeks 10-12):** High-fidelity prototype and testing, user evaluation at UQ Art Museum, final refinement, and exhibition preparation and tradeshow delivery
 
 ---
 
@@ -149,6 +149,30 @@ The final stage focused on refinement, evaluation, and preparation for real-worl
 ### High-Fidelity Prototype (AR Coded / WebAR)
 The final prototype allows users to point their phones at an artwork to see a live overlay of visitor reflections and contribute their own comments. These reflections appear instantly, forming a living layer of shared meaning that grows as more visitors participate.  
 The coded AR version demonstrates the technical potential for deeper interaction, while the WebAR version prioritizes accessibility and ease of use—requiring no app installation and running directly in the browser.
+
+
+<table>
+  <tr>
+    <td style="padding-right:14px; vertical-align:top;">
+      <img src="https://raw.githubusercontent.com/RakshithaDev/DECO3500/bde350a77bd87b9f167a1db625e1c0cdcc818dbb/Media%20-%20Images/hi-fi%20prototype%201.1.jpg" 
+           alt="Hi-Fi Prototype 1.1"
+           style="width:380px; height:auto; border-radius:6px;"/>
+    </td>
+    <td style="padding-right:14px; vertical-align:top;">
+      <img src="https://raw.githubusercontent.com/RakshithaDev/DECO3500/bde350a77bd87b9f167a1db625e1c0cdcc818dbb/Media%20-%20Images/hi-fi%20prototype%201.2.jpg" 
+           alt="Hi-Fi Prototype 1.2"
+           style="width:380px; height:auto; border-radius:6px;"/>
+    </td>
+    <td style="vertical-align:top;">
+      <img src="https://raw.githubusercontent.com/RakshithaDev/DECO3500/bde350a77bd87b9f167a1db625e1c0cdcc818dbb/Media%20-%20Images/hi-fi%20prototype%201.3.jpg" 
+           alt="Hi-Fi Prototype 1.3"
+           style="width:380px; height:auto; border-radius:6px;"/>
+    </td>
+  </tr>
+</table>
+
+
+
 
 ### Evaluation
 We conducted **scenario-based testing at the UQ Art Museum** with ten participants. Visitors described the experience as *“a quiet way to connect with like-minded visitors”* and noted that seeing others’ thoughts enhanced their appreciation of the artwork. Feedback validated our aim of fostering empathy-driven connection without disrupting the physical or emotional experience of the gallery.
