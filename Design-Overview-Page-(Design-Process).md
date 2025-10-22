@@ -1,4 +1,4 @@
-# **Beyond Art | Feel Reflect Connect**
+# **Beyond Art | Feel . Reflect . Connect**
 
 <img src="https://github.com/RakshithaDev/DECO3500/blob/937308554b3c97701b51a8f9a1763cc7fa732da5/Media%20-%20Images/Cover%20img.jpg?raw=true" 
      alt="Cover Image" 
