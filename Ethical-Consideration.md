@@ -9,7 +9,7 @@ BeyondARt began with a simple question: how might technology help people feel co
 
 We followed the *Ethics for Interaction Design* framework by Loke and Matthews (2020) to guide our ethical reasoning throughout the process. It encouraged us to continually ask what values we were designing for and how our choices affected people’s experiences.
 
-| Ethical Competency | Application in BeyondAR |
+| Ethical Competency | Application in BeyondARt |
 |--------------------|--------------------------|
 | **Awareness** | We recognised that public emotional sharing could make some visitors feel vulnerable. During testing, we paid attention to cultural and personal boundaries, ensuring that those who preferred quiet participation could still engage meaningfully. |
 | **Articulation** | We discussed what “good sharing” should feel like and shaped our prompts to encourage reflection rather than judgment. They focused on emotion and interpretation, not preference or evaluation. |
