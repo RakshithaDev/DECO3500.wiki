@@ -6,12 +6,6 @@ BeyondARt explores how mobile and augmented reality technologies can foster emot
 
 ---
 
-## 🔹 Project Overview
-BeyondAR was developed as part of **DECO3500: Social & Mobile Computing** at The University of Queensland.  
-This project investigates how social and mobile interactions can strengthen a sense of presence, empathy, and shared experience in public cultural spaces.
-
----
-
 ## 🔹 Quick Navigation
 
 - [**Design Overview Page**](./Design-Overview-Page-(Design-Process))  
