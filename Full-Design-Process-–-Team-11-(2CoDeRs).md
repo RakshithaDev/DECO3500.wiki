@@ -249,6 +249,5 @@ Live feedback collected during the event highlighted the system’s ability to e
   <img src="https://github.com/RakshithaDev/DECO3500/blob/main/Media%20-%20Images/end-picture.jpg" width="400"/>
 </p>
 
-The project concluded successfully with positive feedback from both tutors and participants.  
-The Tradeshow demonstrated that BeyondARt can enrich gallery experiences by creating **quiet yet meaningful social connections** through technology.
+Big thanks to Team 2CoDeRs and the teaching team for their support and collaboration.
 
