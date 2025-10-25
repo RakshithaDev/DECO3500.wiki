@@ -1,7 +1,3 @@
-# Full Design Process – Team 11 (2CoDeRs)
-
----
-
 ## Design Domain
 
 <p float="left">
