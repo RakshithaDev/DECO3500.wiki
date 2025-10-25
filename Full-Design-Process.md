@@ -1,8 +1,8 @@
-## Design Overview  
+## Full Design Process through whole semester - Team11 2CoDeRs
 
-### Project Overview  
+### Design Domain  
 <p float="left">
-  <img src="https://raw.githubusercontent.com/RakshithaDev/DECO3500/main/Research/overview.png" alt="Research Overview" width="80%"/>
+  <img src="https://raw.githubusercontent.com/RakshithaDev/DECO3500/main/Research/overview.png" alt="Research Overview" width="60%"/>
 </p>  
 
 Our project focuses on **social mobile computing in modern art gallery**, aiming to create **on-site moments** that strengthen **social-emotional connection** between visitors, the artwork, and each other.  
@@ -10,23 +10,43 @@ We explore how subtle cues, co-creation, and multisensory interactions (AR/AI/AU
 
 ---
 
-### Literature Review & Context Observation  
-<p float="left">
-  <img src="https://raw.githubusercontent.com/RakshithaDev/DECO3500/main/Research/overview3.jpg" alt="Literature & Context Observation" width="400"/>
-</p>  
+## Literature Review & Context Observation
 
-We began with a **literature review** and **context observation** to understand current gallery practices.  
-- Literature highlighted how **emotional connection and human context** are often missing in digital gallery tools.  
-- Context observation showed that most **interactive exhibits target children**, leaving adults wanting richer cultural and social connections.  
+### Academic Research
 
-This stage clarified the **gap**: the need for adult-friendly, emotionally engaging, and socially connected gallery experiences.  
+| Story Inspiration Station | Being Encoded | AI-cocreation Music |
+|----------|----------|----------|
+| <img src="https://raw.githubusercontent.com/RakshithaDev/DECO3500/main/Research/AcademicResearchPapers/academic%20research.png" width="280"/> | <img src="https://raw.githubusercontent.com/RakshithaDev/DECO3500/main/Research/AcademicResearchPapers/academic%20research2.png" width="280"/> | <img src="https://raw.githubusercontent.com/RakshithaDev/DECO3500/main/Research/AcademicResearchPapers/academic%20research3.png" width="280"/> |
+
+The literature review focused on understanding how digital tools mediate engagement in art galleries.  
+Findings revealed that while many digital exhibits provide **information access**, they often lack **emotional resonance** and **social reflection**.  
+This reinforced the importance of designing experiences that encourage visitors to emotionally connect and share perspectives.
+
+**Full Research Summary:**  
+[📄 View PDF – Research Summary (Fay)](https://github.com/RakshithaDev/DECO3500/blob/main/Research/AcademicResearchPapers/Research%20Summary-fay.pdf)
+ 
+
+---
+
+### Context Observation
+
+| Gallery Observation |
+|----------------------|
+| <img src="https://raw.githubusercontent.com/RakshithaDev/DECO3500/main/Research/overview3.jpg" width="250"/> |
+
+Through on-site context observation, we identified that most **interactive experiences were targeted at children**,  
+while adults tended to engage passively or seek deeper cultural meaning.  
+This observation highlighted the **gap**: the need for an **adult-friendly, emotionally engaging, and socially connected** gallery experience.
+
+---
+
 
 ---
 
 ### User Research – Interviews  
 To move from insights to design direction, we conducted **10 in-depth interviews**
-- Transcripts: [Interview Transcripts](https://raw.githubusercontent.com/RakshithaDev/DECO3500/main/Research/UserResearch/InterviewTranscripts)  
-- Analysis: [Interview Analysis](https://raw.githubusercontent.com/RakshithaDev/DECO3500/main/Research/UserResearch/InterviewAnalysis) 
+- Transcripts: [Interview Transcripts](https://github.com/RakshithaDev/DECO3500/tree/main/Research/UserResearch/InterviewTranscripts)  
+- Analysis: [Interview Analysis](https://github.com/RakshithaDev/DECO3500/tree/main/Research/UserResearch/InterviewAnalysis) 
 
 The questions explored:  
 - Moments of emotional connection in galleries  
@@ -104,7 +124,8 @@ The flow from input to submission also needed more clarity.
   <img src="https://raw.githubusercontent.com/RakshithaDev/DECO3500/main/Prototypes/Analysis/AR.jpg" alt="AR Concept Analysis" width="300"/>
   <img src="https://raw.githubusercontent.com/RakshithaDev/DECO3500/main/Prototypes/Analysis/MUSIC.jpg" alt="Music Concept Analysis" width="300"/>
 </p>
-#**Early Technical Research**
+
+## Early Technical Research
 
 In the initial stage of the project, the team explored a more traditional approach to building the AR experience by working with Unity. The idea was to create a standalone mobile application that could recognise artworks and display comments directly within the app. During this phase, significant technical research was carried out: testing Unity’s AR Foundation, experimenting with image tracking, and reviewing options for integrating a comment system with a backend.
 
