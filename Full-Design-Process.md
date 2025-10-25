@@ -67,7 +67,7 @@ Designing **brief, on-site micro-interactions** using **AR/AI/AUDIO**, to **stre
 
 
 
-## 🔹 User Analysis Results
+##  User Analysis Results
 From our **domain interviews** with 10 participants, several patterns emerged:  
 - Many wanted social connection, reading others' comments, sharing opinions, or sensing a collective response to the artwork.  
 - Some preferred to avoid direct interaction and instead valued the artist’s own perspective or story.  
@@ -106,6 +106,12 @@ social connection without disturbing the gallery setting.
 Our first iteration prototype was built using paper sketches and user flows, based on our two core concepts — AR and AI music.  
 We tested this with four participants through quick think-aloud sessions.  
 
+sketch:<p float="left">
+<img src="https://github.com/RakshithaDev/DECO3500/blob/main/Prototypes/Materials/prototype1/bf3bc00c38df47993759632514899eb6.jpg" alt="sketch" width="300"/>
+  <img src="https://github.com/RakshithaDev/DECO3500/blob/main/Prototypes/Materials/prototype1/IMG_7863.jpg" alt="sketch" width="300"/>
+<img src="https://github.com/RakshithaDev/DECO3500/blob/main/Prototypes/Materials/prototype1/sketch%20prototype.jpg" alt="sketch" width="300"/>
+
+
 Participants appreciated the idea of seeing others’ reflections but were sometimes confused about specific interactions.  
 The flow from input to submission also needed more clarity.
 
@@ -116,6 +122,8 @@ The flow from input to submission also needed more clarity.
 ### Prototype Photos
 <p float="left">
   <img src="https://raw.githubusercontent.com/RakshithaDev/DECO3500/main/Prototypes/Materials/prototype1/IMG_8057.JPG" alt="Prototype 1 - IMG_8057" width="300"/>
+ <img src="https://github.com/RakshithaDev/DECO3500/blob/main/Prototypes/Materials/prototype1/IMG_8051.JPG" alt="Prototype 1 - IMG_8057" width="300"/>
+<img src="https://github.com/RakshithaDev/DECO3500/blob/main/Prototypes/Materials/prototype1/IMG_8060.JPG" alt="Prototype 1 - IMG_8057" width="300"/>
   <img src="https://raw.githubusercontent.com/RakshithaDev/DECO3500/main/Prototypes/Materials/prototype1/IMG_8064.JPG" alt="Prototype 1 - IMG_8064" width="300"/>
 </p>
 
@@ -155,7 +163,7 @@ Testing was conducted with multiple participants to evaluate navigation, clarity
 ###  - [Interactive Figma Prototype](https://www.figma.com/proto/Q3GDKbPVb6btDj67H2erFc/So-Mo?node-id=29-843&t=q1XB9jqwsnaxf2b3-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=29%3A843)
 <img src="https://raw.githubusercontent.com/RakshithaDev/DECO3500/main/Prototypes/Materials/Images/figma-prototype2.png" alt="Mid-Fidelity Figma Prototype" width="700"/>
 
-## 🔹 Technical implementation-plan
+## Iteration3 Technical implementation-plan
 📌 Overview
 
 This project lets people point their phone at a physical artwork and see a live comments overlay in Augmented Reality (AR).
@@ -177,7 +185,7 @@ Finally, deployment to end users is done through QR codes placed near each artwo
 </p>  
 
 
-### Technical Pivot
+###  Technical Pivot
 Stage 1 – Backend Setup with Google Sheets & Forms
 We began by creating a lightweight backend using Google Forms and Google Sheets, connected through Google Apps Script. This allowed us to collect and store comments in real time, establishing the foundation for user interaction and data handling.
 https://github.com/RakshithaDev/DECO3500/issues/39#issuecomment-3380923311
@@ -191,26 +199,24 @@ Step 3 – Replit for Iteration & Testing
 Finally, we moved to Replit.com for continuous iteration and testing. The initial Figma prototype was uploaded to generate the base layout, followed by several feature enhancements—such as back camera activation, comment and like buttons, share and reply options, artist-specific comments, anonymous posting, emoji reactions, AI-suggested comments, and a bubble effect for interactive engagement. These iterations made the prototype more dynamic and user-friendly. Replit enabled real-time collaboration, faster debugging, and rapid deployment cycles, improving overall workflow efficiency and accessibility.
 https://figma-ar-studio-kwatraprisha49.replit.app/
 
-## 🔹 Next Steps
-Our next stage will refine onboarding and instructions, strengthen social interaction 
-elements, and test the prototype in a gallery-like setting. We will also prepare the poster, 
-short video, and other promotional material for the tradeshow exhibit.
-
 ---
 
-## 🔹 Weekly Logs  
+## Iteration4 - real context teatsing and tradeshow
+preparing
 
-We keep track of our team’s progress and planning through weekly logs.  
-You can view them here: [Weekly_Logs.md](https://github.com/RakshithaDev/DECO3500/blob/main/Weekly_Logs.md) 
+<p float="left">
+  <img src="https://github.com/RakshithaDev/DECO3500/blob/main/Media%20-%20Images/prepare-poster.jpeg" alt="prepare tradshow" width="300"/>
+  <img src="https://github.com/RakshithaDev/DECO3500/blob/main/Media%20-%20Images/prepare-tradeshow.jpeg" alt="prepare tradesowset" width="300"/>
+</p>
+<img src="https://github.com/RakshithaDev/DECO3500/blob/main/Media%20-%20Images/prepare-tradeshow2.jpeg" alt="prepare tradesowset" width="300"/>
+</p>
 
----
+final picture
+poster setting
+https://github.com/RakshithaDev/DECO3500/blob/main/Media%20-%20Images/finalset.jpg
+https://github.com/RakshithaDev/DECO3500/blob/main/Media%20-%20Images/finalset2.jpg
+gallery simulate setting
+https://github.com/RakshithaDev/DECO3500/blob/main/Media%20-%20Images/gallerysetting-tradeshow.jpg
 
-## 🔹 Team Contributions
-Zan focused on building the prototype, user testing, and research analysis.  
-Fay worked on design, prototypes, user testing and research synthesis.  
-Andrew created the graphic design, storyboard, user testing and poster layout.  
-Prisha and Rakshitha concentrated on coding and AR technology integration.  
-
----
-
-
+final -thanks for the team
+https://github.com/RakshithaDev/DECO3500/blob/main/Media%20-%20Images/end-picture.jpg
