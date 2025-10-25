@@ -24,7 +24,7 @@ Ethics, for us, was not a single milestone but a continuing reflection. Each des
 
 ## 2. Ethical Disclaimer Canvas (Ethics for Designers, 2018)
 
-We also worked through the *Ethical Disclaimer Canvas* to clarify responsibilities, boundaries, and potential risks. This process helped the team articulate where our control begins and ends, and to remain accountable for how BeyondAR interacts with people and space.
+We also worked through the *Ethical Disclaimer Canvas* to clarify responsibilities, boundaries, and potential risks. This process helped the team articulate where our control begins and ends, and to remain accountable for how BeyondARt interacts with people and space.
 
 ### The Current Situation
 
@@ -36,7 +36,7 @@ The main stakeholders include gallery visitors, artists, curators, and testing p
 
 ### Design Intentions
 
-BeyondAR was created to support gentle, non-competitive sharing, giving users full control over what they express and how they appear. It encourages empathy and curiosity rather than social comparison and invites participation from people of different languages and technical familiarity.
+BeyondARt was created to support gentle, non-competitive sharing, giving users full control over what they express and how they appear. It encourages empathy and curiosity rather than social comparison and invites participation from people of different languages and technical familiarity.
 
 ### Possible Ethical Risks
 
@@ -60,7 +60,7 @@ Deploying an interactive AR system in a public gallery naturally introduced risk
 
 **Physical and Environmental Risks.** AR markers were placed away from main pathways to avoid obstruction or distraction. Each testing session was supervised, with visible signage to ensure safety.
 
-**Digital and Privacy Risks.** BeyondAR temporarily processed user reflections but stored no personal or identifiable data. All data were anonymised and securely deleted after analysis.
+**Digital and Privacy Risks.** BeyondARt temporarily processed user reflections but stored no personal or identifiable data. All data were anonymised and securely deleted after analysis.
 
 **Emotional and Social Risks.** The open sharing nature of the project created potential for discomfort or negative remarks. We addressed this through light moderation, reflective prompts, and non-competitive interaction design. Participation was fully voluntary, and visitors could simply observe if they preferred.
 
