@@ -159,7 +159,7 @@ Finally, deployment to end users is done through QR codes placed near each artwo
 ### Technical Pivot
 Stage 1 – Backend Setup with Google Sheets & Forms
 We began by creating a lightweight backend using Google Forms and Google Sheets, connected through Google Apps Script. This allowed us to collect and store comments in real time, establishing the foundation for user interaction and data handling.
-<img width="1878" height="130" alt="image" src="https://github.com/user-attachments/assets/4d973418-0c48-45b9-8b67-0d7bac9d4d37" />
+https://github.com/RakshithaDev/DECO3500/issues/39#issuecomment-3380923311
 
 
 Step 2 – WebAR with MindAR (Hosted on GitHub)
@@ -168,6 +168,7 @@ https://github.com/RakshithaDev/DECO3500/issues/40#issuecomment-3423981985
 
 Step 3 – Replit for Iteration & Testing
 Finally, we moved to Replit.com for continuous iteration and testing. The initial Figma prototype was uploaded to generate the base layout, followed by several feature enhancements—such as back camera activation, comment and like buttons, share and reply options, artist-specific comments, anonymous posting, emoji reactions, AI-suggested comments, and a bubble effect for interactive engagement. These iterations made the prototype more dynamic and user-friendly. Replit enabled real-time collaboration, faster debugging, and rapid deployment cycles, improving overall workflow efficiency and accessibility.
+https://figma-ar-studio-kwatraprisha49.replit.app/
 
 ## 🔹 Next Steps
 Our next stage will refine onboarding and instructions, strengthen social interaction 
