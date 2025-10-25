@@ -155,6 +155,17 @@ Finally, deployment to end users is done through QR codes placed near each artwo
   <img src="https://raw.githubusercontent.com/RakshithaDev/DECO3500/main/Prototypes/Materials/Images/codersworking.jpg" alt="Coders Overview" width="40%"/>
 </p>  
 
+
+### Technical Pivot
+Stage 1 – Backend Setup with Google Sheets & Forms
+We began by creating a lightweight backend using Google Forms and Google Sheets, connected through Google Apps Script. This allowed us to collect and store comments in real time, establishing the foundation for user interaction and data handling.
+
+Step 2 – WebAR with MindAR (Hosted on GitHub)
+In the next stage, we developed the AR experience using MindAR, a browser-based AR framework that removed the need for any installations. We began by capturing a glare-free image of the artwork, which was then processed through the MindAR Image Target Compiler to generate the .mind file used for accurate image tracking. The AR scene was designed to overlay interactive comment bubbles and display live data from the Google Sheets backend. The prototype was hosted on GitHub Pages, allowing seamless browser access through QR codes and ensuring smooth cross-platform compatibility for testing and sharing.
+
+Step 3 – Replit for Iteration & Testing
+Finally, we moved to Replit.com for continuous iteration and testing. The initial Figma prototype was uploaded to generate the base layout, followed by several feature enhancements—such as back camera activation, comment and like buttons, share and reply options, artist-specific comments, anonymous posting, emoji reactions, AI-suggested comments, and a bubble effect for interactive engagement. These iterations made the prototype more dynamic and user-friendly. Replit enabled real-time collaboration, faster debugging, and rapid deployment cycles, improving overall workflow efficiency and accessibility.
+
 ## 🔹 Next Steps
 Our next stage will refine onboarding and instructions, strengthen social interaction 
 elements, and test the prototype in a gallery-like setting. We will also prepare the poster, 
