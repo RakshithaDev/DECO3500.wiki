@@ -271,7 +271,20 @@ These directions would strengthen the social fabric of the experience moving fro
 - [Interview Transcripts](https://github.com/RakshithaDev/DECO3500/tree/815a9e5f4990e5bba3e29e3ae81027168aa7087f/Research/UserResearch/InterviewTranscripts)
 - [Prototype Folder](https://github.com/RakshithaDev/DECO3500/tree/815a9e5f4990e5bba3e29e3ae81027168aa7087f/Prototypes)
 - [Promotional Materials](https://github.com/RakshithaDev/DECO3500/tree/815a9e5f4990e5bba3e29e3ae81027168aa7087f/Promotional%20Material)
-- [Add references or citation list]
-
 ---
+## References
+
+1. **antlerboy-B. P. Taylor**, “The Double Diamond as an example of some challenges of attribution in the history of ideas,” *Chosen Path*, accessed Oct. 26, 2025. [Online]. Available: [https://chosen-path.org/2021/05/05/the-double-diamond-as-an-example-of-some-challenges-of-attribution-in-the-history-of-ideas/](https://chosen-path.org/2021/05/05/the-double-diamond-as-an-example-of-some-challenges-of-attribution-in-the-history-of-ideas/)
+
+2. **K. Christodoulou, M. Vayanou, G. Tsampounaris, and Y. Ioannidis**, “MagicARTS: an interactive social journey in the art world,” in *Proceedings of the 22nd Pan-Hellenic Conference on Informatics*, Athens, Greece: ACM, Nov. 2018, pp. 272–277. doi: [10.1145/3291533.3291579](https://doi.org/10.1145/3291533.3291579)
+
+3. **P. Díaz, A. Bellucci, C.-W. Yuan, and I. Aedo**, “Augmented Experiences in Cultural Spaces through Social Participation,” *Journal on Computing and Cultural Heritage (J. Comput. Cult. Herit.)*, vol. 11, no. 4, pp. 1–18, Dec. 2018. doi: [10.1145/3230675](https://doi.org/10.1145/3230675)
+
+4. **G. Alelis**, “Exhibiting emotion: using digital technologies to discover emotional connections,” in *CHI ’13 Extended Abstracts on Human Factors in Computing Systems*, Paris, France: ACM, Apr. 2013, pp. 1017–1022. doi: [10.1145/2468356.2468538](https://doi.org/10.1145/2468356.2468538)
+
+5. **W. Xu et al.**, “Mozualization: Crafting Music and Visual Representation with Multimodal AI,” in *Proceedings of the Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA ’25)*, New York, NY, USA: ACM, Apr. 2025, pp. 1–7. doi: [10.1145/3706599.3719686](https://doi.org/10.1145/3706599.3719686)
+
+6. **S. J. Bowen, H. C. Rowling, and D. Kirk**, “Story Inspiration Station: Deeper Engagement with Museum Objects via Participatory Interpretation,” *Journal on Computing and Cultural Heritage (J. Comput. Cult. Herit.)*, Mar. 2025. doi: [10.1145/3715158](https://doi.org/10.1145/3715158)
+
+7. **Cleveland Museum of Art**, “ArtLens Gallery,” accessed Oct. 26, 2025. [Online]. Available: [https://www.clevelandart.org/artlens-gallery](https://www.clevelandart.org/artlens-gallery)
 
