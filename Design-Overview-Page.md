@@ -48,7 +48,7 @@ Our twelve-week design journey followed the **Double Diamond** [1] model: **Disc
 ---
 
 ## 1. Discover (Weeks 1–3)
-We began by investigating how art gallery experiences can inspire emotional connection. Our literature review covered human-computer interaction [2], AR in museums [3], and emotional engagement in cultural spaces. This research helped us understand how digital layers can complement, not compete with, physical art.
+We began by investigating how art gallery experiences can inspire emotional connection. Our literature review covered human-computer interaction [2], AR in museums [3], and emotional engagement in cultural spaces [4]. This research helped us understand how digital layers can complement, not compete with, physical art.
 
 To ground our findings, we conducted **10 semi-structured interviews** with gallery visitors and art enthusiasts. Participants shared how quiet observation, storytelling, or background music created feelings of empathy and connection. Many expressed that existing interactive elements are often loud or designed for children, highlighting the lack of adult-oriented engagement.
 
@@ -77,7 +77,7 @@ We also visited local galleries to observe user behavior and mapped out existing
 ---
 
 ## 2. Define (Weeks 4-5)
-The team synthesized data through affinity mapping and empathy diagrams, refining our understanding of emotional connection. This process revealed our design challenge: **How might we create adult-friendly, multisensory experiences that allow private reflections to become shared meaning—without disturbing others?**
+The team synthesized data through affinity mapping and empathy diagrams, refining our understanding of emotional connection. This process revealed our design challenge: **How might we create adult-friendly, multisensory experiences that allow private reflections to become shared meaning-without disturbing others?**
 
 We identified an opportunity to strengthen the emotional and social dimensions of art experiences through subtle, technology-mediated interactions. Two key concepts emerged:
 
