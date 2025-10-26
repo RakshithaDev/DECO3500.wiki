@@ -271,8 +271,6 @@ These directions would strengthen the social fabric of the experience moving fro
 - [Interview Transcripts](https://github.com/RakshithaDev/DECO3500/tree/815a9e5f4990e5bba3e29e3ae81027168aa7087f/Research/UserResearch/InterviewTranscripts)
 - [Prototype Folder](https://github.com/RakshithaDev/DECO3500/tree/815a9e5f4990e5bba3e29e3ae81027168aa7087f/Prototypes)
 - [Promotional Materials](https://github.com/RakshithaDev/DECO3500/tree/815a9e5f4990e5bba3e29e3ae81027168aa7087f/Promotional%20Material)
----
-## References
 
 1. **antlerboy-B. P. Taylor**, “The Double Diamond as an example of some challenges of attribution in the history of ideas,” *Chosen Path*, accessed Oct. 26, 2025. [Online]. Available: [https://chosen-path.org/2021/05/05/the-double-diamond-as-an-example-of-some-challenges-of-attribution-in-the-history-of-ideas/](https://chosen-path.org/2021/05/05/the-double-diamond-as-an-example-of-some-challenges-of-attribution-in-the-history-of-ideas/)
 
@@ -288,3 +286,4 @@ These directions would strengthen the social fabric of the experience moving fro
 
 7. **Cleveland Museum of Art**, “ArtLens Gallery,” accessed Oct. 26, 2025. [Online]. Available: [https://www.clevelandart.org/artlens-gallery](https://www.clevelandart.org/artlens-gallery)
 
+---
