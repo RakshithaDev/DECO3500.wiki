@@ -267,7 +267,7 @@ These directions would strengthen the social fabric of the experience moving fro
 
 ---
 
-## References & Links
+## Links & References 
 - [Interview Transcripts](https://github.com/RakshithaDev/DECO3500/tree/815a9e5f4990e5bba3e29e3ae81027168aa7087f/Research/UserResearch/InterviewTranscripts)
 - [Prototype Folder](https://github.com/RakshithaDev/DECO3500/tree/815a9e5f4990e5bba3e29e3ae81027168aa7087f/Prototypes)
 - [Promotional Materials](https://github.com/RakshithaDev/DECO3500/tree/815a9e5f4990e5bba3e29e3ae81027168aa7087f/Promotional%20Material)
